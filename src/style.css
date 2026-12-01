@@ -55,6 +55,28 @@ div[id] {
   scroll-margin-top: 5.5rem;
 }
 
+/* AOS fade-left/fade-right memakai translate3d(±100px,0,0) selama elemen
+   belum ter-reveal, sehingga dokumen melebar ke kanan dan pengunjung bisa
+   menggeser halaman ke rongga cream kosong.
+
+   JANGAN diperbaiki dengan overflow-x: clip/hidden di html, body, atau
+   section: `overflow-x` selain `visible` membuat elemen itu scroll
+   container pada kedua sumbu, sehingga window.scrollTo() berhenti bekerja
+   (scrollY macet di 0) — seluruh halaman tidak bisa di-scroll.
+
+   Perbaikan yang benar: netralkan komponen X dari transform reveal
+   horizontal. Elemen tetap muncul (fade + naik 60px), tapi tidak pernah
+   menonjol keluar kanan. */
+html body [data-aos='fade-left'],
+html body [data-aos='fade-right'] {
+  transform: translate3d(0, 60px, 0);
+}
+
+html body [data-aos='fade-left'].aos-animate,
+html body [data-aos='fade-right'].aos-animate {
+  transform: translate3d(0, 0, 0);
+}
+
 /* Angka odometer: hilangkan celah antar digit */
 .tabular-figures {
   font-variant-numeric: tabular-nums;
