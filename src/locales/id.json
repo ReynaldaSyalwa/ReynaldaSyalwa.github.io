@@ -180,9 +180,21 @@
     "note": "Catatan: belanja iklan ISO April & Mei 2025 tidak tercatat di file sumber, jadi ROAS 2025 dihitung dari bulan yang tercatat saja.",
     "read_order": "Cara membaca",
     "steps": [
-      { "num": "1", "title": "Pilih periode", "desc": "Semua untuk gambaran total, 2025 atau 2026 untuk melihat lompatannya." },
-      { "num": "2", "title": "Lihat empat angka besar", "desc": "Omzet, belanja iklan, ROAS, dan jumlah deal — itu ringkasannya." },
-      { "num": "3", "title": "Turun ke grafik & tabel", "desc": "Grafik menunjukkan bulan mana yang paling bekerja, tabel menunjukkan kliennya." }
+      {
+        "num": "1",
+        "title": "Pilih periode",
+        "desc": "Semua untuk gambaran total, 2025 atau 2026 untuk melihat lompatannya."
+      },
+      {
+        "num": "2",
+        "title": "Lihat empat angka besar",
+        "desc": "Omzet, belanja iklan, ROAS, dan jumlah deal — itu ringkasannya."
+      },
+      {
+        "num": "3",
+        "title": "Turun ke grafik & tabel",
+        "desc": "Grafik menunjukkan bulan mana yang paling bekerja, tabel menunjukkan kliennya."
+      }
     ]
   },
   "ads": {
@@ -215,7 +227,11 @@
     "iwash_col_leads": "Leads",
     "iwash_col_closing": "Closing",
     "iwash_col_revenue": "Omzet",
-    "iwash_col_roas": "ROAS"
+    "iwash_col_roas": "ROAS",
+    "proof_title": "Bukti hasil — Ads Manager asli",
+    "proof_desc": "Screenshot langsung dari Meta Ads Manager akun yang saya kelola. Semua angka di atas berasal dari tabel ini, bukan estimasi.",
+    "proof_badge": "Dokumentasi asli",
+    "proof_zoom": "Perbesar"
   },
   "contact": {
     "title_part1": "Mari",

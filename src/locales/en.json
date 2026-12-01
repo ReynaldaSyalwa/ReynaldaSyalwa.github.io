@@ -180,9 +180,21 @@
     "note": "Note: ISO ad spend for April & May 2025 was not recorded in the source file, so 2025 ROAS is calculated from recorded months only.",
     "read_order": "How to read this",
     "steps": [
-      { "num": "1", "title": "Pick a period", "desc": "All for the total picture, 2025 or 2026 to see the jump." },
-      { "num": "2", "title": "Read the four big numbers", "desc": "Revenue, ad spend, ROAS, and deal count — that is the summary." },
-      { "num": "3", "title": "Go down to chart & table", "desc": "The chart shows which months worked hardest, the table shows the clients." }
+      {
+        "num": "1",
+        "title": "Pick a period",
+        "desc": "All for the total picture, 2025 or 2026 to see the jump."
+      },
+      {
+        "num": "2",
+        "title": "Read the four big numbers",
+        "desc": "Revenue, ad spend, ROAS, and deal count — that is the summary."
+      },
+      {
+        "num": "3",
+        "title": "Go down to chart & table",
+        "desc": "The chart shows which months worked hardest, the table shows the clients."
+      }
     ]
   },
   "ads": {
@@ -215,7 +227,11 @@
     "iwash_col_leads": "Leads",
     "iwash_col_closing": "Closed",
     "iwash_col_revenue": "Revenue",
-    "iwash_col_roas": "ROAS"
+    "iwash_col_roas": "ROAS",
+    "proof_title": "Proof of results — real Ads Manager",
+    "proof_desc": "Screenshots taken directly from the Meta Ads Manager account I managed. Every number above comes from these tables, not an estimate.",
+    "proof_badge": "Original documentation",
+    "proof_zoom": "Enlarge"
   },
   "contact": {
     "title_part1": "Let's",

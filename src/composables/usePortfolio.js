@@ -100,6 +100,20 @@ export const FLYERS = [
   { file: '03_iwash_christmas_15pct_dec2025', brand: 'iwash', title_id: 'Christmas — Diskon 15%', title_en: 'Christmas — 15% Off', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
   { file: '04_iwash_why_choose_us', brand: 'iwash', title_id: 'Kenapa Pilih Iwash Indonesia', title_en: 'Why Choose Iwash Indonesia', tag_id: 'Awareness', tag_en: 'Awareness' },
   { file: '05_iwash_diskon15_batik', brand: 'iwash', title_id: 'Diskon 15% — Edisi Batik', title_en: '15% Off — Batik Edition', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+
+  /* ── batch 3 (des 2026) ─────────────────────────────────────────── */
+  { file: '07_nsm_promo_member', brand: 'iso', title_id: 'Promo for Member — HIPMI & JCI', title_en: 'Member Promo — HIPMI & JCI', tag_id: 'Kolaborasi komunitas', tag_en: 'Community collab' },
+  { file: '08_nsm_iso_5jt', brand: 'iso', title_id: 'Promo Sertifikasi ISO — Mulai 5 Juta', title_en: 'ISO Certification — From 5 Million', tag_id: 'Promo harga', tag_en: 'Price promo' },
+  { file: '09_nsm_bundling_3_sekaligus', brand: 'iso', title_id: 'Bundling 3 Sekaligus — 9001 + 14001 + 45001', title_en: 'Triple Bundle — 9001 + 14001 + 45001', tag_id: 'Penawaran paket', tag_en: 'Bundle offer' },
+  { file: '10_nsm_lebaran_2025', brand: 'iso', title_id: 'Promo Spesial Lebaran 2025', title_en: 'Eid Special 2025', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '11_nsm_hut_surabaya_2025', brand: 'iso', title_id: 'HUT Kota Surabaya 2025', title_en: 'Surabaya City Anniversary 2025', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+
+  { file: '06_iwash_ramadhan_2026', brand: 'iwash', title_id: 'Promo Ramadhan 2026 — Diskon 15%', title_en: 'Ramadan 2026 — 15% Off', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '07_iwash_promo_gajian', brand: 'iwash', title_id: 'Promo Gajian — Gratis 1 Kasur + 1 Sofa', title_en: 'Payday Promo — Free Mattress + Sofa', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '08_iwash_imlek_cs', brand: 'iwash', title_id: 'Promo Imlek — Direct ke CS', title_en: 'Lunar New Year — Direct to CS', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '09_iwash_valentine_2026', brand: 'iwash', title_id: 'Valentine 2026 — Diskon 14%', title_en: 'Valentine 2026 — 14% Off', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '10_iwash_imlek_diskon10', brand: 'iwash', title_id: 'Imlek — Diskon 10%', title_en: 'Lunar New Year — 10% Off', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
+  { file: '11_iwash_promo_55', brand: 'iwash', title_id: 'Promo 5.5 — Gratis Cuci Kasur & Sofa', title_en: '5.5 Promo — Free Mattress & Sofa', tag_id: 'Promo musiman', tag_en: 'Seasonal promo' },
 ]
 
 export const VIDEOS = [
@@ -110,6 +124,51 @@ export const VIDEOS = [
   { file: '05_iwash_puasa_2025', poster: '05_iwash_puasa_2025_mid', brand: 'iwash', ratio: '9:16', duration: '0:27', title_id: 'Testimoni Puasa — Bisa Cuci Sofa & Kasur', title_en: 'Ramadan Testimonial — Sofa & Mattress' },
   { file: '06_iwash_hut_surabaya_2025', poster: '06_iwash_hut_surabaya_2025_mid', brand: 'iwash', ratio: '9:16', duration: '0:23', title_id: 'HUT Surabaya — Di Balik Outlet Iwash', title_en: 'Surabaya Anniversary — Inside Iwash' },
   { file: '07_hut_kantor', poster: '07_hut_kantor_mid', brand: 'iso', ratio: '16:9', duration: '2:05', title_id: 'Ucapan HUT ACM ke-15', title_en: 'ACM 15th Anniversary Message' },
+
+  /* ── batch 3 (des 2026) ─────────────────────────────────────────── */
+  { file: '04_iso_mayday_2026', poster: '04_iso_mayday_2026_mid', brand: 'iso', ratio: '9:16', duration: '0:34', title_id: 'Promo May Day 2026 — 1–10 Mei', title_en: 'May Day Promo 2026 — 1–10 May' },
+  { file: '05_iso_alur_sertifikasi', poster: '05_iso_alur_sertifikasi_mid', brand: 'iso', ratio: '9:16', duration: '0:28', title_id: 'Alur Pengajuan Sertifikasi ISO', title_en: 'ISO Certification Application Flow' },
+  { file: '08_iwash_promo_spesial', poster: '08_iwash_promo_spesial_mid', brand: 'iwash', ratio: '9:16', duration: '0:27', title_id: 'Puasa — Badan Lemes, Sofa Kotor', title_en: 'Fasting — Tired Body, Dirty Sofa' },
+  { file: '09_iwash_diskon15', poster: '09_iwash_diskon15_mid', brand: 'iwash', ratio: '9:16', duration: '0:38', title_id: 'Demo Deep Cleaning + Diskon 15%', title_en: 'Deep Cleaning Demo + 15% Off' },
+  { file: '10_iwash_ramadhan_2026', poster: '10_iwash_ramadhan_2026_mid', brand: 'iwash', ratio: '9:16', duration: '0:30', title_id: 'Promo Ramadhan — 18–28 Maret 2026', title_en: 'Ramadan Promo — 18–28 March 2026' },
+  { file: '11_iwash_ramadhan_feb2026', poster: '11_iwash_ramadhan_feb2026_mid', brand: 'iwash', ratio: '9:16', duration: '0:27', title_id: 'Promo Ramadhan — 18–28 Februari 2026', title_en: 'Ramadan Promo — 18–28 February 2026' },
+]
+
+/* ── bukti screenshot Ads Manager (real, bukan mockup) ─────────────── */
+
+export const PROOFS = [
+  {
+    file: 'metaads_01_mei2026',
+    period: '2026',
+    title_id: 'Ads NSM Mei 2026 — performa bulanan',
+    title_en: 'NSM Ads May 2026 — monthly performance',
+    note_id: 'Reach 23.831 · Impresi 26.518 · 21 percakapan · CPR Rp 30.980',
+    note_en: 'Reach 23,831 · 26,518 impressions · 21 conversations · CPR Rp 30,980',
+  },
+  {
+    file: 'metaads_02_sep2025_mei2025',
+    period: '2025',
+    title_id: 'Ads Sep 2025 – Mei 2025 — tren CTR',
+    title_en: 'Ads Sep 2025 – May 2025 — CTR trend',
+    note_id: 'CTR naik dari 0,68% (Sep) ke 3,82% (Mei)',
+    note_en: 'CTR rising from 0.68% (Sep) to 3.82% (May)',
+  },
+  {
+    file: 'metaads_03_jan_apr2025',
+    period: '2025',
+    title_id: 'Konten Ads Jan–Apr 2025 — 27 kampanye',
+    title_en: 'January–April 2025 content ads — 27 campaigns',
+    note_id: 'Total 27 kampanye · 606 percakapan · spend Rp 8,75 Jt+',
+    note_en: '27 campaigns total · 606 conversations · Rp 8.75M+ spend',
+  },
+  {
+    file: 'metaads_04_mei2026_detail',
+    period: '2026',
+    title_id: 'Ads NSM Mei 2026 — MBG vs ISO',
+    title_en: 'NSM Ads May 2026 — MBG vs ISO',
+    note_id: 'CPR terbaik Rp 3.612 (Ads NSM Mei 2026 MBG)',
+    note_en: 'Best CPR Rp 3,612 (NSM Ads May 2026 MBG)',
+  },
 ]
 
 /* ── formatter ─────────────────────────────────────────────────────── */

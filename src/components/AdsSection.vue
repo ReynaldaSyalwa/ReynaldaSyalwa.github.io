@@ -1,11 +1,11 @@
 <script setup>
-import { computed, watch, nextTick } from 'vue'
+import { computed, ref, watch, nextTick } from 'vue'
 import { useI18n } from 'vue-i18n'
 import AOS from 'aos'
 import { MessageSquare, Eye, MousePointerClick, Wallet, Target, TrendingDown, Users } from 'lucide-vue-next'
 import SectionBanner from './SectionBanner.vue'
 import {
-  PERIOD, activeMeta, filteredCampaigns, PORTFOLIO,
+  PERIOD, activeMeta, filteredCampaigns, PORTFOLIO, PROOFS,
   formatIDR, roasStr, compactNum,
 } from '../composables/usePortfolio'
 
@@ -14,6 +14,14 @@ const { t, locale } = useI18n()
 const meta = activeMeta
 const campaigns = filteredCampaigns
 const iwash = PORTFOLIO.iwash_campaigns
+
+// Bukti Ads Manager difilter periode yang sama dengan metrik.
+const proofs = computed(() =>
+  PERIOD.value === 'all' ? PROOFS : PROOFS.filter(p => p.period === PERIOD.value)
+)
+
+const lightbox = ref(null)
+const proofUrl = f => `/media/proof/${f}.webp`
 
 // Metrik berubah saat filter diganti -> AOS perlu dihitung ulang.
 watch(PERIOD, async () => {
@@ -194,6 +202,74 @@ const metrics = computed(() => [
           </div>
         </div>
       </div>
+
+      <!-- Bukti: screenshot Ads Manager asli -->
+      <div class="mt-10" data-aos="fade-up">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h3 class="font-display text-lg font-extrabold text-ink">{{ t('ads.proof_title') }}</h3>
+            <p class="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-ink/55">{{ t('ads.proof_desc') }}</p>
+          </div>
+          <span class="flex items-center gap-1.5 rounded-pill border border-sage/25 bg-sage/8 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wide2 text-sage">
+            <span class="h-1.5 w-1.5 rounded-full bg-sage"></span>
+            {{ t('ads.proof_badge') }}
+          </span>
+        </div>
+
+        <div class="mt-4 space-y-3">
+          <figure
+            v-for="(p, i) in proofs"
+            :key="p.file"
+            class="group cursor-zoom-in overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft transition-shadow hover:shadow-lift"
+            data-aos="fade-up"
+            :data-aos-delay="i * 70"
+            @click="lightbox = p"
+          >
+            <div class="relative overflow-hidden bg-[#1c1b19] p-2 sm:p-3">
+              <img
+                :src="proofUrl(p.file)"
+                :alt="locale === 'id' ? p.title_id : p.title_en"
+                class="w-full rounded-[10px] transition-transform duration-500 group-hover:scale-[1.01]"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="pointer-events-none absolute bottom-2 right-2 rounded-pill bg-ink/70 px-2.5 py-1 text-[9.5px] font-bold uppercase tracking-wide2 text-white/80 backdrop-blur-sm sm:bottom-3 sm:right-3">
+                {{ t('ads.proof_zoom') }}
+              </span>
+            </div>
+            <figcaption class="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-ink/8 px-4 py-3">
+              <p class="text-[12.5px] font-bold text-ink">{{ locale === 'id' ? p.title_id : p.title_en }}</p>
+              <p class="font-mono text-[10.5px] text-ink/45">{{ locale === 'id' ? p.note_id : p.note_en }}</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
     </div>
+
+    <!-- Lightbox bukti -->
+    <Teleport to="body">
+      <div
+        v-if="lightbox"
+        class="fixed inset-0 z-[80] flex items-center justify-center bg-ink/85 p-4 backdrop-blur-sm"
+        @click.self="lightbox = null"
+      >
+        <div class="max-h-full w-full max-w-5xl overflow-hidden rounded-card bg-white shadow-lift">
+          <div class="flex items-center justify-between gap-4 border-b border-ink/8 px-5 py-3">
+            <p class="text-[13px] font-bold text-ink">{{ locale === 'id' ? lightbox.title_id : lightbox.title_en }}</p>
+            <button
+              type="button"
+              class="rounded-pill bg-ink/5 px-3 py-1.5 text-[11.5px] font-bold text-ink/60 hover:bg-ink/10 hover:text-ink"
+              @click="lightbox = null"
+            >{{ t('common.close') }}</button>
+          </div>
+          <div class="max-h-[76vh] overflow-auto bg-cream p-3">
+            <img :src="proofUrl(lightbox.file)" alt="" class="w-full rounded-card" />
+          </div>
+          <p class="border-t border-ink/8 px-5 py-2.5 font-mono text-[10.5px] text-ink/45">
+            {{ locale === 'id' ? lightbox.note_id : lightbox.note_en }}
+          </p>
+        </div>
+      </div>
+    </Teleport>
   </section>
 </template>
