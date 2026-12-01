@@ -4,9 +4,12 @@
  * ke salah satu sisi. Divisi Teknikal Administrasi memakai alur SOP
  * sertifikasi (tanpa menampilkan flowchart internalnya).
  */
+import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t, tm } = useI18n()
+
+const zoom = ref(false)
 
 // Binding (bukan atribut statis) supaya Vite tidak meng-hash ulang file.
 const clientProof = '/media/proof/client_01_wa_followup.webp'
@@ -113,17 +116,45 @@ const divisions = [
               {{ t('roles.proof_desc') }}
             </p>
           </div>
-          <img
-            :src="clientProof"
-            :alt="t('roles.proof_title')"
-            class="w-full rounded-card border border-ink/8 shadow-soft"
-            width="1254"
-            height="1254"
-            loading="lazy"
-            decoding="async"
-          />
+          <div class="relative cursor-zoom-in" @click="zoom = true">
+            <img
+              :src="clientProof"
+              :alt="t('roles.proof_title')"
+              class="w-full rounded-card border border-ink/8 shadow-soft"
+              width="1254"
+              height="1254"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="pointer-events-none absolute bottom-2 right-2 rounded-pill bg-ink/75 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wide2 text-white/85 backdrop-blur-sm">
+              {{ t('ads.proof_zoom') }}
+            </span>
+          </div>
         </div>
       </figure>
     </div>
+
+    <!-- Lightbox bukti klien -->
+    <Teleport to="body">
+      <div
+        v-if="zoom"
+        class="fixed inset-0 z-[80] flex items-center justify-center bg-ink/85 p-4 backdrop-blur-sm"
+        @click.self="zoom = false"
+      >
+        <div class="max-h-full w-full max-w-5xl overflow-hidden rounded-card bg-white shadow-lift">
+          <div class="flex items-center justify-between gap-4 border-b border-ink/8 px-5 py-3">
+            <p class="text-[13px] font-bold text-ink">{{ t('roles.proof_title') }}</p>
+            <button
+              type="button"
+              class="rounded-pill bg-ink/5 px-3 py-1.5 text-[11.5px] font-bold text-ink/60 hover:bg-ink/10 hover:text-ink"
+              @click="zoom = false"
+            >{{ t('common.close') }}</button>
+          </div>
+          <div class="max-h-[78vh] overflow-auto bg-cream p-3">
+            <img :src="clientProof" alt="" class="w-full rounded-card" />
+          </div>
+        </div>
+      </div>
+    </Teleport>
   </section>
 </template>
