@@ -6,7 +6,8 @@ const { t, locale } = useI18n()
 const period = activePeriod
 
 // Binding (bukan atribut statis) supaya Vite tidak meng-hash ulang file.
-const aboutPhoto = '/media/profile/syasya-casual.webp'
+// Foto cutout transparan — latar polos, tanpa frame.
+const aboutPhoto = '/media/profile/syasya-about.png'
 
 const stats = [
   { key: 'about.stat_deals', dark: false },
@@ -83,23 +84,21 @@ const stats = [
           </div>
         </div>
 
-        <!-- Kanan: foto -->
+        <!-- Kanan: foto cutout polos (tanpa frame, tanpa latar) -->
         <div data-aos="fade-left" data-aos-delay="100">
-          <div class="relative">
-            <div class="aspect-[4/5] overflow-hidden rounded-card bg-ink/5 shadow-soft">
-              <img
-                :src="aboutPhoto"
-                :alt="t('about.title')"
-                class="h-full w-full object-cover object-top"
-                width="1000"
-                height="1250"
-                loading="lazy"
-              />
-            </div>
-            <!-- Badge kecil (di dalam tepi foto) -->
-            <div class="absolute bottom-4 left-4 rounded-card bg-ink/95 px-4 py-3 shadow-lift backdrop-blur">
-              <p class="font-display text-2xl font-extrabold leading-none text-amber">{{ t('hero.exp_number') }}</p>
-              <p class="mt-1 text-[9.5px] font-medium uppercase tracking-wide2 text-white/60">
+          <div class="relative flex flex-col items-center justify-center">
+            <img
+              :src="aboutPhoto"
+              :alt="t('about.title')"
+              class="h-auto w-full max-w-[380px] object-contain drop-shadow-[0_18px_38px_rgba(17,17,17,0.10)]"
+              width="559"
+              height="1250"
+              loading="lazy"
+            />
+            <!-- Badge kecil — di bawah foto, tidak menimpa subjek -->
+            <div class="mt-5 rounded-card bg-ink/95 px-4 py-3 shadow-lift backdrop-blur">
+              <p class="text-center font-display text-2xl font-extrabold leading-none text-amber">{{ t('hero.exp_number') }}</p>
+              <p class="mt-1 text-center text-[9.5px] font-medium uppercase tracking-wide2 text-white/60">
                 {{ t('about.stat_exp') }}
               </p>
             </div>

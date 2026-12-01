@@ -135,15 +135,16 @@ export const VIDEOS = [
 ]
 
 /* ── bukti screenshot Ads Manager (real, bukan mockup) ─────────────── */
+/* Urutan array = urutan tampil: 2025 di atas, 2026 di bawah. */
 
 export const PROOFS = [
   {
-    file: 'metaads_01_mei2026',
-    period: '2026',
-    title_id: 'Ads NSM Mei 2026 — performa bulanan',
-    title_en: 'NSM Ads May 2026 — monthly performance',
-    note_id: 'Reach 23.831 · Impresi 26.518 · 21 percakapan · CPR Rp 30.980',
-    note_en: 'Reach 23,831 · 26,518 impressions · 21 conversations · CPR Rp 30,980',
+    file: 'metaads_03_jan_apr2025',
+    period: '2025',
+    title_id: 'Konten Ads Jan–Apr 2025 — 27 kampanye',
+    title_en: 'January–April 2025 content ads — 27 campaigns',
+    note_id: 'Total 27 kampanye · 606 percakapan · spend Rp 8,75 Jt+',
+    note_en: '27 campaigns total · 606 conversations · Rp 8.75M+ spend',
   },
   {
     file: 'metaads_02_sep2025_mei2025',
@@ -154,28 +155,28 @@ export const PROOFS = [
     note_en: 'CTR rising from 0.68% (Sep) to 3.82% (May)',
   },
   {
-    file: 'metaads_03_jan_apr2025',
-    period: '2025',
-    title_id: 'Konten Ads Jan–Apr 2025 — 27 kampanye',
-    title_en: 'January–April 2025 content ads — 27 campaigns',
-    note_id: 'Total 27 kampanye · 606 percakapan · spend Rp 8,75 Jt+',
-    note_en: '27 campaigns total · 606 conversations · Rp 8.75M+ spend',
-  },
-  {
-    file: 'metaads_04_mei2026_detail',
-    period: '2026',
-    title_id: 'Ads NSM Mei 2026 — MBG vs ISO',
-    title_en: 'NSM Ads May 2026 — MBG vs ISO',
-    note_id: 'CPR terbaik Rp 3.612 (Ads NSM Mei 2026 MBG)',
-    note_en: 'Best CPR Rp 3,612 (NSM Ads May 2026 MBG)',
-  },
-  {
     file: 'metaads_05_feb_okt_2026',
     period: 'span', // melintasi 2025 & 2026 -> selalu tampil
     title_id: 'Ads Okt 2025 – Feb 2026 — efisiensi per bulan',
     title_en: 'Ads Oct 2025 – Feb 2026 — monthly efficiency',
     note_id: 'November 2025 terbaik: 75 percakapan · CPR Rp 5.435 · reach 12.611',
     note_en: 'Best month Nov 2025: 75 conversations · CPR Rp 5,435 · 12,611 reach',
+  },
+  {
+    file: 'metaads_01_mei2026',
+    period: '2026',
+    title_id: 'Ads NSM Mar–Mei 2026 — performa bulanan',
+    title_en: 'NSM Ads Mar–May 2026 — monthly performance',
+    note_id: 'Reach 23.831 · Impresi 26.518 · 21 percakapan · CPR Rp 30.980',
+    note_en: 'Reach 23,831 · 26,518 impressions · 21 conversations · CPR Rp 30,980',
+  },
+  {
+    file: 'metaads_04_mei2026_detail',
+    period: '2026',
+    title_id: 'Ads NSM Apr–Mei 2026 — MBG vs ISO',
+    title_en: 'NSM Ads Apr–May 2026 — MBG vs ISO',
+    note_id: 'CPR terbaik Rp 3.612 (Ads NSM Mei 2026 MBG)',
+    note_en: 'Best CPR Rp 3,612 (NSM Ads May 2026 MBG)',
   },
 ]
 
