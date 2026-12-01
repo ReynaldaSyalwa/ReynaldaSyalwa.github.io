@@ -148,8 +148,8 @@ export const PROOFS = [
   {
     file: 'metaads_02_sep2025_mei2025',
     period: '2025',
-    title_id: 'Ads Sep 2025 – Mei 2025 — tren CTR',
-    title_en: 'Ads Sep 2025 – May 2025 — CTR trend',
+    title_id: 'Ads Mei – Sep 2025 — tren CTR naik',
+    title_en: 'Ads May – Sep 2025 — rising CTR trend',
     note_id: 'CTR naik dari 0,68% (Sep) ke 3,82% (Mei)',
     note_en: 'CTR rising from 0.68% (Sep) to 3.82% (May)',
   },

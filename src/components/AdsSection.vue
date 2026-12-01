@@ -233,13 +233,13 @@ const metrics = computed(() => [
                 loading="lazy"
                 decoding="async"
               />
-              <span class="pointer-events-none absolute bottom-2 right-2 rounded-pill bg-ink/70 px-2.5 py-1 text-[9.5px] font-bold uppercase tracking-wide2 text-white/80 backdrop-blur-sm sm:bottom-3 sm:right-3">
-                {{ t('ads.proof_zoom') }}
-              </span>
             </div>
             <figcaption class="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-ink/8 px-4 py-3">
               <p class="text-[12.5px] font-bold text-ink">{{ locale === 'id' ? p.title_id : p.title_en }}</p>
               <p class="font-mono text-[10.5px] text-ink/45">{{ locale === 'id' ? p.note_id : p.note_en }}</p>
+              <span class="ml-auto rounded-pill bg-amber/12 px-2.5 py-1 text-[9.5px] font-bold uppercase tracking-wide2 text-amber-deep">
+                {{ t('ads.proof_zoom') }}
+              </span>
             </figcaption>
           </figure>
         </div>
