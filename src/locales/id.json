@@ -1,6 +1,7 @@
 {
   "nav": {
     "about": "Tentang",
+    "roles": "Peran",
     "experience": "Pengalaman",
     "skills": "Keahlian",
     "work": "Karya",
@@ -42,7 +43,7 @@
   "about": {
     "title": "tentang.",
     "p1": "Lulusan S1 Sistem Informasi Universitas Dinamika dengan IPK 3,78, kini bekerja penuh waktu sebagai Digital Marketing Specialist & Teknikal Administrasi di PT. Anugrah Cipta Management.",
-    "p2": "Saya menangani dua baris bisnis sekaligus: layanan sertifikasi ISO/NSM untuk institusi, PT, dan yayasan; serta IWASH cleaning service untuk konsumen rumah tangga. Peran saya bukan hanya menjalankan iklan — tapi merancang materi promosi, mengelola audiens, menindaklanjuti prospek, menyusun invoice, hingga mengawal proses sertifikasi sampai sertifikat terbit.",
+    "p2": "Saya bekerja di dua divisi sekaligus: sebagai Teknikal Administrasi yang mengurus berkas dan mengawal sertifikasi ISO klien sampai diakui badan akreditasi Inggris (IASCB), dan sebagai Digital Marketing Specialist yang menjalankan iklan, membuat materi promosi, dan menutup penjualan — untuk layanan sertifikasi ISO/NSM maupun IWASH cleaning service.",
     "p3": "Di luar pekerjaan utama, saya mengerjakan desain flyer, editing video promosi, dan pengelolaan sosial media — karena konten yang tepat adalah bahan bakar utama dari iklan yang bekerja.",
     "stat_exp": "Tahun pengalaman",
     "stat_deals": "Deal closing",
@@ -63,7 +64,7 @@
     "e1_role": "Digital Marketing Specialist & Teknikal Administrasi",
     "e1_company": "PT. Anugrah Cipta Management",
     "e1_period": "Nov 2023 – Sekarang",
-    "e1_desc": "Mengelola kampanye Meta Ads untuk layanan sertifikasi ISO, membuat desain flyer dan video promosi, menindaklanjuti prospek dari iklan, menyusun invoice, sampai mengawal administrasi sertifikasi hingga sertifikat terbit.",
+    "e1_desc": "Dua peran berjalan bersamaan. Sebagai Teknikal Administrasi: mengolah data klien ke Excel, menyusun agreement di Word, memeriksa biodata & NIB, membuat CPI berbahasa Inggris, lalu mengawal submission sampai approved IASCB. Sebagai Digital Marketing: menjalankan Meta Ads, membuat flyer & video promosi, menindaklanjuti prospek, dan menyusun invoice serta laporan performa.",
     "e2_role": "Desain Grafis & Designer UI/UX",
     "e2_company": "PT. Solusi Eksplorasi Rembulan Utama — MSIB",
     "e2_period": "Mar 2023 – Jul 2023",
@@ -255,5 +256,35 @@
     "loading": "Memuat…",
     "prev": "Sebelumnya",
     "next": "Selanjutnya"
+  },
+  "roles": {
+    "title": "dua peran.",
+    "lead": "Di PT. Anugrah Cipta Management saya bekerja di dua divisi sekaligus — bukan di salah satunya saja. Satu sisi mengurus administrasi teknis sertifikasi, sisi lain menjalankan pemasaran digital. Keduanya bertemu di klien yang sama.",
+    "tech_tag": "DIVISI 01 · ADMINISTRASI TEKNIS",
+    "tech": "Teknikal Administrasi",
+    "tech_desc": "Saya mengelola berkas klien sertifikasi dari data mentah sampai sertifikat terbit, dan menjadi titik temu dengan badan akreditasi internasional.",
+    "tech_steps": [
+      "Mengolah data klien — data perusahaan, PIC, dan kebutuhan sertifikasi — menjadi rekap Excel yang rapi sebagai satu sumber data.",
+      "Menyusun Agreement kerja sama dari Microsoft Word sesuai lingkup dan nilai sertifikasi yang disepakati.",
+      "Menerima dan memeriksa kelengkapan berkas: form biodata pelanggan, NIB, dan dokumen legalitas perusahaan.",
+      "Membuat CPI (Client Profile Information) dalam format Word berbahasa Inggris sebagai permohonan resmi ke badan akreditasi.",
+      "Mengajukan CPI beserta Req Audit Report dari auditor ke QA Koordinator untuk persetujuan sebelum sertifikat dicetak.",
+      "Mengawal submission sampai mendapat approved dari IASCB — badan akreditasi Inggris — lalu memastikan sertifikat dan laporan audit sampai ke tangan klien."
+    ],
+    "tech_result": "Hasil: sertifikat ISO terbit dan diakui internasional, dengan dokumen administrasi yang rapi dan tertelusur.",
+    "marketing_tag": "DIVISI 02 · PEMASARAN DIGITAL",
+    "marketing": "Digital Marketing",
+    "marketing_desc": "Saya menjalankan akuisisi klien lewat iklan berbayar dan konten — dari materi promosi sampai closing.",
+    "marketing_steps": [
+      "Merancang strategi kampanye dan menentukan audiens Meta Ads untuk dua baris bisnis: sertifikasi ISO/NSM dan IWASH cleaning service.",
+      "Membuat materi iklan sendiri — desain flyer, copywriting, dan editing video promosi.",
+      "Menjalankan dan mengoptimalkan kampanye: menguji kreatif, memantau biaya per percakapan, dan menekan CPR.",
+      "Menindaklanjuti prospek yang masuk dari iklan sampai menjadi percakapan penjualan dan closing.",
+      "Menyusun invoice serta laporan performa bulanan yang bisa dibaca klien non-teknis."
+    ],
+    "marketing_result": "Hasil: 22 deal closing senilai Rp 229,08 juta, blended ROAS 23,06x dari belanja iklan Rp 9,9 juta.",
+    "proof_tag": "BUKTI PENANGANAN KLIEN",
+    "proof_title": "Percakapan klien: invoice, laporan audit, dan follow-up",
+    "proof_desc": "Contoh alur komunikasi saya dengan klien sertifikasi — mengirim invoice dan laporan audit, mengonfirmasi jadwal proses, lalu menindaklanjuti sampai dokumen diterima. Nama dan isi dokumen disamarkan."
   }
 }

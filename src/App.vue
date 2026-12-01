@@ -3,6 +3,7 @@ import Navbar from './components/Navbar.vue'
 import HeroSection from './components/HeroSection.vue'
 import MarqueeTicker from './components/MarqueeTicker.vue'
 import AboutSection from './components/AboutSection.vue'
+import RolesSection from './components/RolesSection.vue'
 import ExperienceSection from './components/ExperienceSection.vue'
 import SkillsSection from './components/SkillsSection.vue'
 import WorkGallery from './components/WorkGallery.vue'
@@ -21,6 +22,7 @@ import ContactFooter from './components/ContactFooter.vue'
       <MarqueeTicker />
 
       <AboutSection />
+      <RolesSection />
       <ExperienceSection />
       <SkillsSection />
 

@@ -8,6 +8,7 @@ const open = ref(false)
 
 const links = [
   { href: '#about', key: 'nav.about' },
+  { href: '#roles', key: 'nav.roles' },
   { href: '#experience', key: 'nav.experience' },
   { href: '#skills', key: 'nav.skills' },
   { href: '#work', key: 'nav.work' },
