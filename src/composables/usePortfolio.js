@@ -169,6 +169,14 @@ export const PROOFS = [
     note_id: 'CPR terbaik Rp 3.612 (Ads NSM Mei 2026 MBG)',
     note_en: 'Best CPR Rp 3,612 (NSM Ads May 2026 MBG)',
   },
+  {
+    file: 'metaads_05_feb_okt_2026',
+    period: 'span', // melintasi 2025 & 2026 -> selalu tampil
+    title_id: 'Ads Okt 2025 – Feb 2026 — efisiensi per bulan',
+    title_en: 'Ads Oct 2025 – Feb 2026 — monthly efficiency',
+    note_id: 'November 2025 terbaik: 75 percakapan · CPR Rp 5.435 · reach 12.611',
+    note_en: 'Best month Nov 2025: 75 conversations · CPR Rp 5,435 · 12,611 reach',
+  },
 ]
 
 /* ── formatter ─────────────────────────────────────────────────────── */

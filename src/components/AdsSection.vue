@@ -16,8 +16,11 @@ const campaigns = filteredCampaigns
 const iwash = PORTFOLIO.iwash_campaigns
 
 // Bukti Ads Manager difilter periode yang sama dengan metrik.
+// `period: 'span'` = screenshot mencakup dua tahun, jadi selalu ditampilkan.
 const proofs = computed(() =>
-  PERIOD.value === 'all' ? PROOFS : PROOFS.filter(p => p.period === PERIOD.value)
+  PERIOD.value === 'all'
+    ? PROOFS
+    : PROOFS.filter(p => p.period === PERIOD.value || p.period === 'span')
 )
 
 const lightbox = ref(null)
