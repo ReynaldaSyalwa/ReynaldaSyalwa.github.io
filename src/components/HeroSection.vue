@@ -39,11 +39,11 @@ const heroPortrait = '/media/profile/syasya-portrait.png'
       <div class="relative">
         <h1 class="font-display text-display font-extrabold tracking-tightest text-ink" data-aos="fade-up">
           <span class="mb-1 block text-[0.32em] font-medium tracking-normal text-ink/40">{{ t('hero.hello') }}</span>
-          <span class="text-amber">SyaSya</span><span class="ml-1 inline-block -translate-y-3 text-[0.46em]">👋</span>,
+          <span class="text-amber">{{ t('hero.name') }}</span><span class="ml-1 inline-block -translate-y-3 text-[0.46em] whitespace-nowrap">👋,</span>
         </h1>
 
         <p
-          class="mt-1 max-w-2xl font-display text-display-sm font-semibold text-ink/80"
+          class="mt-1 max-w-4xl font-display text-display-sm font-semibold text-ink/80"
           data-aos="fade-up"
           data-aos-delay="100"
         >

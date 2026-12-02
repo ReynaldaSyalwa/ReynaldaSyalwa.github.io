@@ -171,12 +171,12 @@ export const PROOFS = [
     note_en: 'Reach 23,831 · 26,518 impressions · 21 conversations · CPR Rp 30,980',
   },
   {
-    file: 'metaads_04_mei2026_detail',
+    file: 'metaads_06_jun_nov_2026',
     period: '2026',
-    title_id: 'Ads NSM Apr–Mei 2026 — MBG vs ISO',
-    title_en: 'NSM Ads Apr–May 2026 — MBG vs ISO',
-    note_id: 'CPR terbaik Rp 3.612 (Ads NSM Mei 2026 MBG)',
-    note_en: 'Best CPR Rp 3,612 (NSM Ads May 2026 MBG)',
+    title_id: 'Ads NSM Jun–Nov 2026 — performa per bulan',
+    title_en: 'NSM Ads Jun–Nov 2026 — monthly performance',
+    note_id: 'Nov terluas: reach 34.929 · Agu terefisien: CPR Rp 9.930',
+    note_en: 'Widest Nov: 34,929 reach · most efficient Aug: CPR Rp 9,930',
   },
 ]
 
