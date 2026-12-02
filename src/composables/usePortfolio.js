@@ -141,10 +141,10 @@ export const PROOFS_NSM = [
   {
     file: 'metaads_03_jan_apr2025',
     period: '2025',
-    title_id: 'Konten Ads Jan–Apr 2025 — 27 kampanye',
-    title_en: 'January–April 2025 content ads — 27 campaigns',
-    note_id: 'Total 27 kampanye · 606 percakapan · spend Rp 8,75 Jt+',
-    note_en: '27 campaigns total · 606 conversations · Rp 8.75M+ spend',
+    title_id: 'Konten Ads Jan–Apr 2025 — 5 kampanye',
+    title_en: 'January–April 2025 content ads — 5 campaigns',
+    note_id: '5 kampanye Jan–Apr · total 2025–2026: 26 kampanye · 607 percakapan · Rp 8,70 Jt',
+    note_en: '5 campaigns Jan–Apr · 2025–2026 total: 26 campaigns · 607 conversations · Rp 8.70M',
   },
   {
     file: 'metaads_02_sep2025_mei2025',

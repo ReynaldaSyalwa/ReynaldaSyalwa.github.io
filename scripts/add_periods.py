@@ -1,84 +1,102 @@
 #!/usr/bin/env python3
-"""Tambah blok `periods` ke portfolio_data.json: agregat Semua / 2025 / 2026.
+"""Hitung `periods` dan `meta_ads` di portfolio_data.json.
 
-Satu sumber kebenaran untuk filter periode di website. Angka dihitung dari
-deals_list + monthly, lalu diverifikasi dengan assert agar tidak ada drift.
+SATU sumber angka belanja iklan: Meta Ads Manager — tabel `campaigns`, yang
+tiap barisnya punya screenshot bukti. Laporan evaluasi bulanan tidak dipakai
+lagi karena nominalnya berbeda dari Ads Manager dan dulu tampil berdampingan
+sehingga terbaca kontradiktif.
+
+ROAS = omzet closing / belanja iklan Ads Manager.
 """
 import json
+import re
 from pathlib import Path
 
-ROOT = Path('/home/sya/ReynaldaSyalwa.github.io')
-DATA = ROOT / 'src/data/portfolio_data.json'
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "src" / "data" / "portfolio_data.json"
 
-d = json.loads(DATA.read_text())
-lines = d['business_lines']
+PERIODS = (("all", (2025, 2026)), ("2025", (2025,)), ("2026", (2026,)))
 
-periods = {}
-for key, years in [('all', (2025, 2026)), ('2025', (2025,)), ('2026', (2026,))]:
-    deals = 0
-    revenue = 0
-    spend = 0
-    campaigns = 0
-    for line in lines:
-        for deal in line['deals_list']:
-            if deal['year'] in years:
-                deals += 1
-                revenue += deal['deal_value']
-        for m in line['monthly']:
-            if m['year'] in years:
-                spend += m['ad_spend']
-    for c in d['campaigns']:
-        cyear = 2025 if '2025' in c['period'] else 2026
-        if cyear in years:
-            campaigns += 1
 
-    roas = round(revenue / spend, 2) if spend else 0
-    periods[key] = {
-        'deals': deals,
-        'revenue': revenue,
-        'ad_spend': spend,
-        'roas': roas,
-        'avg_deal_value': round(revenue / deals) if deals else 0,
-        'campaigns': campaigns,
-    }
+def year_of(period):
+    """'April 2026 (MDC/MBG)' -> 2026; 'Promo Lebaran 2025' -> 2025."""
+    m = re.search(r"(20\d{2})", period)
+    if not m:
+        raise ValueError(f"tidak ada tahun di period: {period!r}")
+    return int(m.group(1))
 
-# ---- verifikasi terhadap angka yang sudah disepakati dengan SyaSya ----
-assert periods['all']['deals'] == 22, periods['all']
-assert periods['all']['revenue'] == 229_080_000, periods['all']
-assert periods['all']['ad_spend'] == 9_934_605, periods['all']
-assert periods['all']['roas'] == 23.06, periods['all']
 
-assert periods['2025']['deals'] == 12, periods['2025']
-assert periods['2025']['revenue'] == 82_904_000, periods['2025']
-assert periods['2025']['ad_spend'] == 5_199_457, periods['2025']
+def main():
+    d = json.loads(DATA.read_text())
+    campaigns = d["campaigns"]
+    lines = d["business_lines"]
 
-assert periods['2026']['deals'] == 10, periods['2026']
-assert periods['2026']['revenue'] == 146_176_000, periods['2026']
-assert periods['2026']['ad_spend'] == 4_735_148, periods['2026']
+    periods = {}
+    agg = {}
 
-# Meta ads agregat (untuk kartu statistik section 03)
-agg = {}
-for key, years in [('all', (2025, 2026)), ('2025', (2025,)), ('2026', (2026,))]:
-    cs = [c for c in d['campaigns'] if (2025 if '2025' in c['period'] else 2026) in years]
-    agg[key] = {
-        'campaigns': len(cs),
-        'spend': sum(c['amount_spent'] for c in cs),
-        'reach': sum(c['reach'] for c in cs),
-        'impressions': sum(c['impressions'] for c in cs),
-        'chats': sum(c['results_messaging'] for c in cs),
-        'link_clicks': sum(c['link_clicks'] for c in cs),
-        'best_cpr': min(c['cost_per_result'] for c in cs) if cs else 0,
-    }
-    agg[key]['cost_per_chat'] = round(agg[key]['spend'] / agg[key]['chats']) if agg[key]['chats'] else 0
+    for key, years in PERIODS:
+        deals = revenue = 0
+        for line in lines:
+            for deal in line["deals_list"]:
+                if deal["year"] in years:
+                    deals += 1
+                    revenue += deal["deal_value"]
 
-d['periods'] = periods
-d['meta_ads'] = agg
+        rows = [c for c in campaigns if year_of(c["period"]) in years]
+        spend = sum(c["amount_spent"] for c in rows)
+        chats = sum(c["results_messaging"] for c in rows)
 
-DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
+        periods[key] = {
+            "deals": deals,
+            "revenue": revenue,
+            "ad_spend": spend,
+            "roas": round(revenue / spend, 2) if spend else 0,
+            "avg_deal_value": round(revenue / deals) if deals else 0,
+            "campaigns": len(rows),
+        }
+        agg[key] = {
+            "campaigns": len(rows),
+            "spend": spend,
+            "reach": sum(c["reach"] for c in rows),
+            "impressions": sum(c["impressions"] for c in rows),
+            "chats": chats,
+            "link_clicks": sum(c["link_clicks"] for c in rows),
+            "best_cpr": min(c["cost_per_result"] for c in rows) if rows else 0,
+            "cost_per_chat": round(spend / chats) if chats else 0,
+        }
 
-print('periods:')
-for k, v in periods.items():
-    print(f"  {k:>4}: {v['deals']:>2} deal · Rp {v['revenue']:>12,} · spend Rp {v['ad_spend']:>9,} · {v['roas']:>6}x · {v['campaigns']} kampanye")
-print('meta_ads:')
-for k, v in agg.items():
-    print(f"  {k:>4}: {v['campaigns']:>2} kampanye · {v['chats']:>4} chat · {v['reach']:>7,} reach · CPR terbaik Rp {v['best_cpr']:,} · cost/chat Rp {v['cost_per_chat']:,}")
+    d["periods"] = periods
+    d["meta_ads"] = agg
+
+    # ── guard 1: belanja di periods harus identik dengan agregat Ads Manager
+    for key in ("all", "2025", "2026"):
+        assert periods[key]["ad_spend"] == agg[key]["spend"], (key, periods[key], agg[key])
+
+    # ── guard 2: chart bulanan harus menjumlah ke angka yang sama
+    iso_chart = sum(m["ad_spend"] for m in lines[0]["monthly"])
+    assert iso_chart == agg["all"]["spend"], (
+        "chart bulanan tidak sama dengan Ads Manager", iso_chart, agg["all"]["spend"])
+
+    # ── guard 3: belanja IWASH sudah terpisah di tabel musiman, jangan dobel
+    assert all(m["ad_spend"] == 0 for m in lines[1]["monthly"]), (
+        "belanja IWASH dobel: muncul di chart bulanan dan tabel musiman")
+
+    # ── guard 4: jumlah kampanye = jumlah baris tabel rincian
+    assert len(campaigns) == 26, len(campaigns)
+
+    DATA.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
+
+    print("periods (sumber belanja: Meta Ads Manager)")
+    for key, v in periods.items():
+        print(f"  {key:>4}: {v['deals']:>2} deal | omzet Rp {v['revenue']:>12,} | "
+              f"belanja Rp {v['ad_spend']:>9,} | ROAS {v['roas']:>6}x | {v['campaigns']} kampanye")
+    print("meta_ads")
+    for key, v in agg.items():
+        print(f"  {key:>4}: {v['campaigns']:>2} kampanye | {v['chats']:>3} chat | "
+              f"{v['reach']:>7,} reach | CPR terbaik Rp {v['best_cpr']:,} | "
+              f"biaya/chat Rp {v['cost_per_chat']:,}")
+    print("\nguard lolos: periods == meta_ads == chart bulanan")
+
+
+if __name__ == "__main__":
+    main()

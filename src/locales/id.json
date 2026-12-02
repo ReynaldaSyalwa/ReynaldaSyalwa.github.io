@@ -164,7 +164,7 @@
     "table_value": "Nilai",
     "table_total": "Subtotal",
     "table_empty": "Tidak ada transaksi pada periode ini",
-    "note": "Catatan: belanja iklan ISO April & Mei 2025 tidak tercatat di file sumber, jadi ROAS 2025 dihitung dari bulan yang tercatat saja.",
+    "note": "Catatan: belanja iklan diambil langsung dari Meta Ads Manager (26 kampanye); ROAS = omzet closing dibagi belanja iklan.",
     "read_order": "Cara membaca",
     "steps": [
       {
@@ -183,7 +183,7 @@
         "desc": "Grafik menunjukkan bulan mana yang paling bekerja, tabel menunjukkan kliennya."
       }
     ],
-    "metric_spend_note": "dari laporan evaluasi bulanan"
+    "metric_spend_note": "dari Meta Ads Manager"
   },
   "ads": {
     "index": "03",
@@ -272,7 +272,7 @@
       "Menindaklanjuti prospek yang masuk dari iklan sampai menjadi percakapan penjualan dan closing.",
       "Menyusun invoice serta laporan performa bulanan yang bisa dibaca klien non-teknis."
     ],
-    "marketing_result": "Hasil: 22 deal closing senilai Rp 229,08 juta, blended ROAS 23,06x dari belanja iklan Rp 9,9 juta."
+    "marketing_result": "Hasil: 22 deal closing senilai Rp 229,08 juta, blended ROAS 26,33x dari belanja iklan Rp 8,70 juta (Meta Ads Manager)."
   },
   "admin_page": {
     "back": "Kembali ke portofolio",

@@ -16,8 +16,8 @@
   "totals": {
     "deals": 22,
     "revenue": 229080000,
-    "ad_spend": 9934605,
-    "roas": 23.06,
+    "ad_spend": 8699913,
+    "roas": 26.33,
     "avg_deal_value": 10412727
   },
   "business_lines": [
@@ -25,8 +25,8 @@
       "id": "iso",
       "deals": 16,
       "revenue": 226984000,
-      "ad_spend": 9374244,
-      "roas": 24.21,
+      "ad_spend": 8699913,
+      "roas": 26.09,
       "deals_list": [
         {
           "period": "2025-01",
@@ -181,7 +181,7 @@
           "label_en": "Jan 2025",
           "short_id": "Jan 2025",
           "short_en": "Jan 2025",
-          "ad_spend": 654790,
+          "ad_spend": 165450,
           "revenue": 5550000,
           "has_campaign": true
         },
@@ -192,7 +192,7 @@
           "label_en": "Feb 2025",
           "short_id": "Feb 2025",
           "short_en": "Feb 2025",
-          "ad_spend": 506000,
+          "ad_spend": 270271,
           "revenue": 0,
           "has_campaign": true
         },
@@ -203,8 +203,30 @@
           "label_en": "Mar 2025",
           "short_id": "Mar 2025",
           "short_en": "Mar 2025",
-          "ad_spend": 365000,
+          "ad_spend": 688735,
           "revenue": 0,
+          "has_campaign": true
+        },
+        {
+          "period": "2025-04",
+          "year": 2025,
+          "label_id": "April 2025",
+          "label_en": "April 2025",
+          "short_id": "Apr 2025",
+          "short_en": "Apr 2025",
+          "ad_spend": 379770,
+          "revenue": 0,
+          "has_campaign": true
+        },
+        {
+          "period": "2025-05",
+          "year": 2025,
+          "label_id": "Mei 2025",
+          "label_en": "May 2025",
+          "short_id": "Mei 2025",
+          "short_en": "May 2025",
+          "ad_spend": 383510,
+          "revenue": 526000,
           "has_campaign": true
         },
         {
@@ -214,7 +236,7 @@
           "label_en": "Jun 2025",
           "short_id": "Jun 2025",
           "short_en": "Jun 2025",
-          "ad_spend": 511721,
+          "ad_spend": 511712,
           "revenue": 0,
           "has_campaign": true
         },
@@ -280,7 +302,7 @@
           "label_en": "Dec 2025",
           "short_id": "Des 2025",
           "short_en": "Dec 2025",
-          "ad_spend": 328468,
+          "ad_spend": 327116,
           "revenue": 31080000,
           "has_campaign": true
         },
@@ -291,7 +313,7 @@
           "label_en": "Jan 2026",
           "short_id": "Jan 2026",
           "short_en": "Jan 2026",
-          "ad_spend": 258160,
+          "ad_spend": 232577,
           "revenue": 5000000,
           "has_campaign": true
         },
@@ -302,7 +324,7 @@
           "label_en": "Feb 2026",
           "short_id": "Feb 2026",
           "short_en": "Feb 2026",
-          "ad_spend": 507219,
+          "ad_spend": 267234,
           "revenue": 0,
           "has_campaign": true
         },
@@ -313,7 +335,7 @@
           "label_en": "Mar 2026",
           "short_id": "Mar 2026",
           "short_en": "Mar 2026",
-          "ad_spend": 155620,
+          "ad_spend": 140198,
           "revenue": 0,
           "has_campaign": true
         },
@@ -324,7 +346,7 @@
           "label_en": "Apr 2026",
           "short_id": "Apr 2026",
           "short_en": "Apr 2026",
-          "ad_spend": 486333,
+          "ad_spend": 438174,
           "revenue": 0,
           "has_campaign": true
         },
@@ -335,7 +357,7 @@
           "label_en": "May 2026",
           "short_id": "Mei 2026",
           "short_en": "May 2026",
-          "ad_spend": 740000,
+          "ad_spend": 686698,
           "revenue": 44760000,
           "has_campaign": true
         },
@@ -346,7 +368,7 @@
           "label_en": "Jun 2026",
           "short_id": "Jun 2026",
           "short_en": "Jun 2026",
-          "ad_spend": 176428,
+          "ad_spend": 158944,
           "revenue": 0,
           "has_campaign": true
         },
@@ -357,7 +379,7 @@
           "label_en": "Jul 2026",
           "short_id": "Jul 2026",
           "short_en": "Jul 2026",
-          "ad_spend": 214960,
+          "ad_spend": 193658,
           "revenue": 10440000,
           "has_campaign": true
         },
@@ -368,7 +390,7 @@
           "label_en": "Aug 2026",
           "short_id": "Agu 2026",
           "short_en": "Aug 2026",
-          "ad_spend": 396799,
+          "ad_spend": 357477,
           "revenue": 21756000,
           "has_campaign": true
         },
@@ -379,7 +401,7 @@
           "label_en": "Sep 2026",
           "short_id": "Sep 2026",
           "short_en": "Sep 2026",
-          "ad_spend": 401130,
+          "ad_spend": 361378,
           "revenue": 6500000,
           "has_campaign": true
         },
@@ -390,7 +412,7 @@
           "label_en": "Oct 2026",
           "short_id": "Okt 2026",
           "short_en": "Oct 2026",
-          "ad_spend": 498499,
+          "ad_spend": 449098,
           "revenue": 0,
           "has_campaign": true
         },
@@ -401,7 +423,7 @@
           "label_en": "Nov 2026",
           "short_id": "Nov 2026",
           "short_en": "Nov 2026",
-          "ad_spend": 400000,
+          "ad_spend": 414796,
           "revenue": 15540000,
           "has_campaign": true
         },
@@ -412,7 +434,7 @@
           "label_en": "Dec 2026",
           "short_id": "Des 2026",
           "short_en": "Dec 2026",
-          "ad_spend": 500000,
+          "ad_spend": 0,
           "revenue": 42180000,
           "has_campaign": true
         }
@@ -488,7 +510,7 @@
           "label_en": "Feb 2025",
           "short_id": "Feb 2025",
           "short_en": "Feb 2025",
-          "ad_spend": 88263,
+          "ad_spend": 0,
           "revenue": 835000,
           "has_campaign": true
         },
@@ -499,7 +521,7 @@
           "label_en": "Mar 2025",
           "short_id": "Mar 2025",
           "short_en": "Mar 2025",
-          "ad_spend": 272098,
+          "ad_spend": 0,
           "revenue": 735000,
           "has_campaign": true
         },
@@ -510,7 +532,7 @@
           "label_en": "May 2025",
           "short_id": "Mei 2025",
           "short_en": "May 2025",
-          "ad_spend": 200000,
+          "ad_spend": 0,
           "revenue": 526000,
           "has_campaign": true
         }
@@ -841,24 +863,24 @@
     "all": {
       "deals": 22,
       "revenue": 229080000,
-      "ad_spend": 9934605,
-      "roas": 23.06,
+      "ad_spend": 8699913,
+      "roas": 26.33,
       "avg_deal_value": 10412727,
       "campaigns": 26
     },
     "2025": {
       "deals": 12,
       "revenue": 82904000,
-      "ad_spend": 5199457,
-      "roas": 15.94,
+      "ad_spend": 4999681,
+      "roas": 16.58,
       "avg_deal_value": 6908667,
       "campaigns": 13
     },
     "2026": {
       "deals": 10,
       "revenue": 146176000,
-      "ad_spend": 4735148,
-      "roas": 30.87,
+      "ad_spend": 3700232,
+      "roas": 39.5,
       "avg_deal_value": 14617600,
       "campaigns": 13
     }
