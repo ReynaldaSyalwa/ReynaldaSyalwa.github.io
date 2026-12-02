@@ -24,19 +24,14 @@ body {
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  /* AOS fade-left/fade-right memakai translate3d(100px) yang memperlebar
-     halaman ke kanan. `clip` dipakai (bukan `hidden`) supaya elemen
-     position: sticky di dalamnya tetap berfungsi. */
-  overflow-x: clip;
 }
 
-/* Fallback untuk browser lama yang belum mendukung overflow: clip */
-@supports not (overflow: clip) {
-  html,
-  body {
-    overflow-x: hidden;
-  }
-}
+/* Catatan: JANGAN pasang overflow-x: clip/hidden di html atau body.
+   `overflow-x` selain `visible` membuat elemen itu jadi scroll container
+   pada kedua sumbu, sehingga window.scrollTo() macet di 0 dan gambar
+   loading="lazy" tidak pernah masuk viewport untuk diunduh.
+   Pencegah overclowing AOS ditangani di bawah dengan menetralkan
+   komponen X dari transform reveal horizontal. */
 
 /* ── Tekstur grain halus di atas latar cream ─────────────────────── */
 .grain::before {
