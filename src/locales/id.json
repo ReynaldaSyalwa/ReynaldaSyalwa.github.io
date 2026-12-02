@@ -9,7 +9,8 @@
     "growth": "Hasil",
     "ads": "Iklan",
     "contact": "Kontak",
-    "cta": "Ajak Kerja Sama"
+    "cta": "Ajak Kerja Sama",
+    "admin": "Teknikal Admin"
   },
   "hero": {
     "hello": "Halo, saya",
@@ -232,7 +233,9 @@
     "proof_title": "Bukti hasil — Ads Manager asli",
     "proof_desc": "Screenshot langsung dari Meta Ads Manager akun yang saya kelola. Semua angka di atas berasal dari tabel ini, bukan estimasi.",
     "proof_badge": "Dokumentasi asli",
-    "proof_zoom": "Perbesar"
+    "proof_zoom": "Perbesar",
+    "proof_nsm": "Bukti hasil kampanye Meta Ads — NSM",
+    "proof_iwash": "Bukti hasil kampanye Meta Ads — IWASH Indonesia"
   },
   "contact": {
     "title_part1": "Mari",
@@ -283,5 +286,26 @@
       "Menyusun invoice serta laporan performa bulanan yang bisa dibaca klien non-teknis."
     ],
     "marketing_result": "Hasil: 22 deal closing senilai Rp 229,08 juta, blended ROAS 23,06x dari belanja iklan Rp 9,9 juta."
+  },
+  "admin_page": {
+    "back": "Kembali ke portofolio",
+    "eyebrow": "DIVISI 01 · ADMINISTRASI TEKNIS",
+    "title": "Teknikal Admin",
+    "lead": "Sisi lain pekerjaan saya: mengolah data klien sertifikasi, menyusun dokumen, dan mengawal permohonan sampai sertifikat terbit dan diakui badan akreditasi Inggris (IASCB). Halaman ini khusus berisi bukti kerja administrasi — tidak dicampur dengan materi digital marketing.",
+    "docs_title": "Bukti dokumen kerja",
+    "docs_desc": "Tabel di bawah berasal dari pekerjaan administrasi sertifikasi yang saya kelola sendiri. Nama klien dan nomor kontak disamarkan.",
+    "zoom": "Perbesar",
+    "d_rekap": "Rekap data ads & pipeline penawaran",
+    "n_rekap": "Rekap prospek iklan per bulan untuk NSM dan IWASH: status, budget, dan catatan tindak lanjut. Nomor kontak disensor.",
+    "d_evaluasi": "Evaluasi bulanan & detail klien",
+    "n_evaluasi": "Rekap 12 bulan: total klien, omzet, realisasi, pending, dan lost — plus rincian biaya sertifikasi, fee external, dan omzet per klien.",
+    "d_request": "Log request sertifikat Januari–April 2026",
+    "n_request": "Log permohonan sertifikat: tanggal order, request, realisasi, dan kirim untuk setiap klien, dengan status Selesai / Revisi Data / Final / On Progress.",
+    "d_sertifikat": "Log sertifikat training",
+    "n_sertifikat": "Pencatatan nomor sertifikat training, tema, tanggal pelaksanaan, dan status softcopy maupun cetak.",
+    "cta_title": "Butuh sisi pemasaran digitalnya juga?",
+    "cta_desc": "Saya juga menjalankan Meta Ads, membuat materi promosi, dan menutup penjualan — lihat bukti hasil kampanyenya di halaman utama.",
+    "cta_marketing": "Lihat hasil kampanye",
+    "cta_contact": "Hubungi saya"
   }
 }

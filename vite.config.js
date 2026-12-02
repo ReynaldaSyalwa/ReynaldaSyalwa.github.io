@@ -15,7 +15,8 @@ export default defineConfig({
     emptyOutDir: true,
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'template.html')
+        main: resolve(__dirname, 'template.html'),
+        admin: resolve(__dirname, 'admin.html')
       }
     }
   }

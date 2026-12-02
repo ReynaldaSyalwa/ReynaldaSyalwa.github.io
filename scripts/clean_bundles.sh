@@ -4,7 +4,7 @@ set -e
 cd /home/sya/ReynaldaSyalwa.github.io
 for f in assets/*; do
   b=$(basename "$f")
-  if ! grep -q "$b" index.html; then
+  if ! grep -q "$b" index.html && ! grep -q "$b" teknikal-admin.html 2>/dev/null; then
     rm -f "$f"
     echo "removed $b"
   fi

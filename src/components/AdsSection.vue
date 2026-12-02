@@ -5,7 +5,7 @@ import AOS from 'aos'
 import { MessageSquare, Eye, MousePointerClick, Wallet, Target, TrendingDown, Users } from 'lucide-vue-next'
 import SectionBanner from './SectionBanner.vue'
 import {
-  PERIOD, activeMeta, filteredCampaigns, PORTFOLIO, PROOFS,
+  PERIOD, activeMeta, filteredCampaigns, PORTFOLIO, PROOFS_NSM, PROOFS_IWASH,
   formatIDR, roasStr, compactNum,
 } from '../composables/usePortfolio'
 
@@ -15,13 +15,15 @@ const meta = activeMeta
 const campaigns = filteredCampaigns
 const iwash = PORTFOLIO.iwash_campaigns
 
-// Bukti Ads Manager difilter periode yang sama dengan metrik.
+// Bukti Ads Manager dipisah per brand: NSM dan IWASH punya judul sendiri.
 // `period: 'span'` = screenshot mencakup dua tahun, jadi selalu ditampilkan.
-const proofs = computed(() =>
+const byPeriod = list => computed(() =>
   PERIOD.value === 'all'
-    ? PROOFS
-    : PROOFS.filter(p => p.period === PERIOD.value || p.period === 'span')
+    ? list
+    : list.filter(p => p.period === PERIOD.value || p.period === 'span')
 )
+const proofsNsm = byPeriod(PROOFS_NSM)
+const proofsIwash = byPeriod(PROOFS_IWASH)
 
 const lightbox = ref(null)
 const proofUrl = f => `/media/proof/${f}.webp`
@@ -219,9 +221,47 @@ const metrics = computed(() => [
           </span>
         </div>
 
-        <div class="mt-4 space-y-3">
+        <!-- Grup 1: NSM -->
+        <h4 class="mt-6 flex items-center gap-2 font-display text-[15px] font-extrabold text-ink">
+          <span class="h-2 w-2 rounded-full bg-amber"></span>
+          {{ t('ads.proof_nsm') }}
+        </h4>
+        <div class="mt-3 space-y-3">
           <figure
-            v-for="(p, i) in proofs"
+            v-for="(p, i) in proofsNsm"
+            :key="p.file"
+            class="group cursor-zoom-in overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft transition-shadow hover:shadow-lift"
+            data-aos="fade-up"
+            :data-aos-delay="i * 70"
+            @click="lightbox = p"
+          >
+            <div class="relative overflow-hidden bg-[#1c1b19] p-2 sm:p-3">
+              <img
+                :src="proofUrl(p.file)"
+                :alt="locale === 'id' ? p.title_id : p.title_en"
+                class="w-full rounded-[10px] transition-transform duration-500 group-hover:scale-[1.01]"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-ink/8 px-4 py-3">
+              <p class="text-[12.5px] font-bold text-ink">{{ locale === 'id' ? p.title_id : p.title_en }}</p>
+              <p class="font-mono text-[10.5px] text-ink/45">{{ locale === 'id' ? p.note_id : p.note_en }}</p>
+              <span class="ml-auto rounded-pill bg-amber/12 px-2.5 py-1 text-[9.5px] font-bold uppercase tracking-wide2 text-amber-deep">
+                {{ t('ads.proof_zoom') }}
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Grup 2: IWASH -->
+        <h4 class="mt-8 flex items-center gap-2 font-display text-[15px] font-extrabold text-ink">
+          <span class="h-2 w-2 rounded-full bg-sage"></span>
+          {{ t('ads.proof_iwash') }}
+        </h4>
+        <div class="mt-3 space-y-3">
+          <figure
+            v-for="(p, i) in proofsIwash"
             :key="p.file"
             class="group cursor-zoom-in overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft transition-shadow hover:shadow-lift"
             data-aos="fade-up"

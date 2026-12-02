@@ -134,10 +134,10 @@ export const VIDEOS = [
   { file: '11_iwash_ramadhan_feb2026', poster: '11_iwash_ramadhan_feb2026_mid', brand: 'iwash', ratio: '9:16', duration: '0:27', title_id: 'Promo Ramadhan — 18–28 Februari 2026', title_en: 'Ramadan Promo — 18–28 February 2026' },
 ]
 
-/* ── bukti screenshot Ads Manager (real, bukan mockup) ─────────────── */
-/* Urutan array = urutan tampil: 2025 di atas, 2026 di bawah. */
+/* ── bukti screenshot Ads Manager — dipisah per brand ────────────────── */
+/* Urutan array = urutan tampil: 2025 di atas, 2026 di bawah.            */
 
-export const PROOFS = [
+export const PROOFS_NSM = [
   {
     file: 'metaads_03_jan_apr2025',
     period: '2025',
@@ -177,6 +177,17 @@ export const PROOFS = [
     title_en: 'NSM Ads Jun–Nov 2026 — monthly performance',
     note_id: 'Nov terluas: reach 34.929 · Agu terefisien: CPR Rp 9.930',
     note_en: 'Widest Nov: 34,929 reach · most efficient Aug: CPR Rp 9,930',
+  },
+]
+
+export const PROOFS_IWASH = [
+  {
+    file: 'metaads_07_iwash_2025',
+    period: '2025',
+    title_id: 'Ads IWASH 2025 — Feb sampai Sep',
+    title_en: 'IWASH Ads 2025 — Feb through Sep',
+    note_id: '123 percakapan · spend Rp 1,11 Jt · CPR terbaik Rp 5.312 (Mei)',
+    note_en: '123 conversations · Rp 1.11M spend · best CPR Rp 5,312 (May)',
   },
 ]
 

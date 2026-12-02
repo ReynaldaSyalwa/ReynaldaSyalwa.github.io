@@ -17,6 +17,9 @@ const links = [
   { href: '#ads', key: 'nav.ads' },
 ]
 
+// Halaman terpisah (bukan anchor) — bukti kerja Teknikal Admin.
+const pageLink = { href: './teknikal-admin.html', key: 'nav.admin' }
+
 function toggleLocale() {
   locale.value = locale.value === 'id' ? 'en' : 'id'
   localStorage.setItem('syasya_lang', locale.value)
@@ -40,6 +43,10 @@ function toggleLocale() {
           :href="l.href"
           class="transition-colors hover:text-ink"
         >{{ t(l.key) }}</a>
+        <a
+          :href="pageLink.href"
+          class="inline-flex items-center gap-1 rounded-pill border border-ink/15 px-2.5 py-1 text-[11.5px] font-semibold text-ink/70 transition-colors hover:border-ink/35 hover:text-ink"
+        >{{ t(pageLink.key) }}</a>
       </nav>
 
       <div class="flex items-center gap-3">
@@ -83,6 +90,11 @@ function toggleLocale() {
           class="rounded-lg py-2 text-sm font-medium text-ink/75 hover:bg-ink/5 hover:text-ink"
           @click="open = false"
         >{{ t(l.key) }}</a>
+        <a
+          :href="pageLink.href"
+          class="rounded-lg py-2 text-sm font-semibold text-amber-deep hover:bg-ink/5"
+          @click="open = false"
+        >{{ t(pageLink.key) }} →</a>
         <a
           href="#contact"
           class="mt-2 inline-flex items-center justify-center rounded-pill bg-ink py-2.5 text-sm font-semibold text-white"

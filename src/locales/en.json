@@ -9,7 +9,8 @@
     "growth": "Results",
     "ads": "Ads",
     "contact": "Contact",
-    "cta": "Let's Work Together"
+    "cta": "Let's Work Together",
+    "admin": "Technical Admin"
   },
   "hero": {
     "hello": "Hi, I'm",
@@ -232,7 +233,9 @@
     "proof_title": "Proof of results — real Ads Manager",
     "proof_desc": "Screenshots taken directly from the Meta Ads Manager account I managed. Every number above comes from these tables, not an estimate.",
     "proof_badge": "Original documentation",
-    "proof_zoom": "Enlarge"
+    "proof_zoom": "Enlarge",
+    "proof_nsm": "Meta Ads results — NSM campaigns",
+    "proof_iwash": "Meta Ads results — IWASH Indonesia campaigns"
   },
   "contact": {
     "title_part1": "Let's",
@@ -283,5 +286,26 @@
       "Issuing invoices and monthly performance reports that non-technical clients can read."
     ],
     "marketing_result": "Result: 22 closed deals worth Rp 229.08 million, blended ROAS 23.06x on Rp 9.9 million of ad spend."
+  },
+  "admin_page": {
+    "back": "Back to portfolio",
+    "eyebrow": "DIVISION 01 · TECHNICAL ADMINISTRATION",
+    "title": "Technical Admin",
+    "lead": "The other side of my work: processing certification client data, drafting documents, and escorting applications through to certificates issued and recognised by the UK accreditation body (IASCB). This page holds administrative work only — not mixed with digital marketing material.",
+    "docs_title": "Work document evidence",
+    "docs_desc": "The tables below come from certification administrative work I managed myself. Client names and contact numbers are masked.",
+    "zoom": "Enlarge",
+    "d_rekap": "Ad data recap & offer pipeline",
+    "n_rekap": "Monthly ad prospect recap for NSM and IWASH: status, budget, and follow-up notes. Contact numbers are redacted.",
+    "d_evaluasi": "Monthly evaluation & client detail",
+    "n_evaluasi": "12-month recap: total clients, revenue, realised, pending, and lost — plus certification cost, external fee, and revenue detail per client.",
+    "d_request": "Certificate request log January–April 2026",
+    "n_request": "Certificate application log: order, request, realisation, and delivery dates per client, with status Selesai / Revisi Data / Final / On Progress.",
+    "d_sertifikat": "Training certificate log",
+    "n_sertifikat": "Recording of training certificate numbers, themes, execution dates, and softcopy/print status.",
+    "cta_title": "Need the digital marketing side too?",
+    "cta_desc": "I also run Meta Ads, produce promotional material, and close sales — see the campaign evidence on the main page.",
+    "cta_marketing": "View campaign results",
+    "cta_contact": "Contact me"
   }
 }
