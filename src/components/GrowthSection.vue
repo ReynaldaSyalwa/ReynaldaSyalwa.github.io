@@ -263,7 +263,7 @@ watch([PERIOD, locale], () => {
                   :key="`${row.period}-${row.client}`"
                   class="border-b border-ink/5 last:border-0 hover:bg-ink/[0.015]"
                 >
-                  <td class="px-5 py-2.5 text-[12.5px] font-medium text-ink">{{ row.client }}</td>
+                  <td class="px-5 py-2.5 text-[12.5px] font-medium text-ink">{{ row.client_full_masked || row.client }}</td>
                   <td class="px-5 py-2.5 text-[11.5px] text-ink/50">{{ row.service }}</td>
                   <td class="px-5 py-2.5 text-right font-mono text-[12px] font-semibold text-ink tabular-figures">
                     {{ formatIDR(row.deal_value) }}

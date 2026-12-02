@@ -14,8 +14,8 @@ const heroPortrait = '/media/profile/syasya-portrait.png'
 <template>
   <section id="top" class="relative overflow-hidden bg-cream pt-8 pb-14 sm:pt-12 sm:pb-20">
     <div class="mx-auto max-w-shell px-5 sm:px-8">
-      <!-- Baris atas: ketersediaan kiri, tautan hasil kanan -->
-      <div class="mb-8 flex flex-wrap items-center justify-between gap-3" data-aos="fade-down">
+      <!-- Baris atas: ketersediaan + dua tautan hasil kinerja -->
+      <div class="mb-8 space-y-4" data-aos="fade-down">
         <span
           class="inline-flex items-center gap-2 rounded-pill border border-ink/15 bg-white/70 px-3.5 py-1.5 text-[10.5px] font-semibold uppercase tracking-wide2 text-ink/70"
         >
@@ -26,13 +26,37 @@ const heroPortrait = '/media/profile/syasya-portrait.png'
           {{ t('hero.availability') }}
         </span>
 
-        <a
-          href="./digital-marketing.html"
-          class="group inline-flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide2 text-ink/45 transition-colors hover:text-ink"
-        >
-          {{ t('nav.marketing') }} — {{ t('hero.link_results') }}
-          <ArrowRight class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-        </a>
+        <!-- Dua CTA hasil kinerja: sengaja besar dan berwarna supaya tidak
+             terlewat. Satu amber (marketing), satu gelap (administrasi). -->
+        <div class="flex flex-wrap gap-2.5">
+          <a
+            href="./digital-marketing.html"
+            class="group inline-flex items-center gap-2.5 rounded-pill bg-amber px-5 py-3 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-amber-deep hover:shadow-lift"
+          >
+            <span class="font-display text-[13px] font-extrabold leading-tight tracking-tight text-ink sm:text-[14.5px]">
+              {{ t('nav.marketing') }}
+            </span>
+            <span class="h-4 w-px bg-ink/20" aria-hidden="true" />
+            <span class="text-[11px] font-bold uppercase tracking-wide2 text-ink/70 sm:text-[11.5px]">
+              {{ t('hero.link_results') }}
+            </span>
+            <ArrowRight class="h-4 w-4 text-ink transition-transform group-hover:translate-x-1" />
+          </a>
+
+          <a
+            href="./teknikal-admin.html"
+            class="group inline-flex items-center gap-2.5 rounded-pill bg-ink px-5 py-3 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-ink/85 hover:shadow-lift"
+          >
+            <span class="font-display text-[13px] font-extrabold leading-tight tracking-tight text-white sm:text-[14.5px]">
+              {{ t('nav.admin') }}
+            </span>
+            <span class="h-4 w-px bg-white/25" aria-hidden="true" />
+            <span class="text-[11px] font-bold uppercase tracking-wide2 text-amber sm:text-[11.5px]">
+              {{ t('hero.link_results') }}
+            </span>
+            <ArrowRight class="h-4 w-4 text-amber transition-transform group-hover:translate-x-1" />
+          </a>
+        </div>
       </div>
 
       <!-- Headline -->

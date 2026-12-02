@@ -6,8 +6,8 @@
     "experience": "Experience",
     "skills": "Skills",
     "work": "Work",
-    "marketing": "Digital Marketing",
-    "admin": "Technical Admin",
+    "marketing": "Digital Marketing Results",
+    "admin": "Technical Admin Results",
     "contact": "Contact",
     "cta": "Let's Work Together"
   },
@@ -282,10 +282,6 @@
     "docs_title": "Work document evidence",
     "docs_desc": "The tables below come from certification administrative work I managed myself. Client names and contact numbers are masked.",
     "zoom": "Enlarge",
-    "d_rekap": "Ad data recap & offer pipeline",
-    "n_rekap": "Monthly ad prospect recap for NSM and IWASH: status, budget, and follow-up notes. Contact numbers are redacted.",
-    "d_evaluasi": "Monthly evaluation & client detail",
-    "n_evaluasi": "12-month recap: total clients, revenue, realised, pending, and lost — plus certification cost, external fee, and revenue detail per client.",
     "d_request": "Certificate request log January–April 2026",
     "n_request": "Certificate application log: order, request, realisation, and delivery dates per client, with status Selesai / Revisi Data / Final / On Progress.",
     "d_sertifikat": "Training certificate log",
@@ -293,9 +289,7 @@
     "cta_title": "Need the digital marketing side too?",
     "cta_desc": "I also run Meta Ads, produce promotional material, and close sales — see the campaign evidence on the main page.",
     "cta_marketing": "Open the Digital Marketing page",
-    "cta_contact": "Contact me",
-    "d_rekap2": "Monthly ad recap — condensed view",
-    "n_rekap2": "12-month summary January–December: DEAL/PENDING status, budget per month block, and total ad revenue. Contact numbers are redacted."
+    "cta_contact": "Contact me"
   },
   "mk_page": {
     "back": "Back to portfolio",

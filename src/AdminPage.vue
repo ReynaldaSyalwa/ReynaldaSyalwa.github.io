@@ -7,7 +7,7 @@
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import {
-  FileSpreadsheet, ClipboardList, BadgeCheck, Wallet, ArrowUpRight,
+  FileSpreadsheet, BadgeCheck, ArrowUpRight,
 } from 'lucide-vue-next'
 
 const { t, locale } = useI18n()
@@ -15,10 +15,10 @@ const { t, locale } = useI18n()
 const zoom = ref(null)
 const url = f => `/media/admin/${f}.webp`
 
+// Tiga dokumen rekap/evaluasi dihapus atas permintaan SyaSya: isinya tabel
+// internal yang memuat nama PT dan angka operasional. Yang tersisa hanya dua
+// log yang memang bukti proses ke badan akreditasi.
 const docs = [
-  { key: 'rekap', file: 'admin_01_rekap_ads_pipeline', icon: ClipboardList },
-  { key: 'rekap2', file: 'admin_02_rekap_ads_bulanan', icon: ClipboardList },
-  { key: 'evaluasi', file: 'admin_03_evaluasi_nov2026', icon: Wallet },
   { key: 'request', file: 'admin_04_log_request', icon: FileSpreadsheet },
   { key: 'sertifikat', file: 'admin_05_log_sertifikat_training', icon: BadgeCheck },
 ]

@@ -33,7 +33,7 @@
           "month_label": "Januari 2025",
           "year": 2025,
           "client": "Law Firm AS & Partner",
-          "client_full_masked": "L** F*** A* &*** P******",
+          "client_full_masked": "Law Firm A* P******",
           "service": "Konsultasi & Sertifikasi ISO",
           "deal_value": 5550000
         },
@@ -42,7 +42,7 @@
           "month_label": "Juli 2025",
           "year": 2025,
           "client": "PT. Tunas Karya Sulawesi",
-          "client_full_masked": "P* T**** K**** S*******",
+          "client_full_masked": "PT. T**** K**** S*******",
           "service": "Sertifikasi ISO",
           "deal_value": 18870000
         },
@@ -51,7 +51,7 @@
           "month_label": "November 2025",
           "year": 2025,
           "client": "Yayasan KPM Hadist (Dapur SPPG)",
-          "client_full_masked": "Y****** K** H***** (***** S****",
+          "client_full_masked": "Yayasan K** H***** D**** S***",
           "service": "Sertifikasi ISO Pangan",
           "deal_value": 9990000
         },
@@ -60,7 +60,7 @@
           "month_label": "November 2025",
           "year": 2025,
           "client": "CV. Hypnosis Indonesia",
-          "client_full_masked": "C* H******* I********",
+          "client_full_masked": "CV. H******* I********",
           "service": "Sertifikasi ISO",
           "deal_value": 8658000
         },
@@ -69,7 +69,7 @@
           "month_label": "November 2025",
           "year": 2025,
           "client": "Yayasan Nurul Anwar (Dapur SPPG)",
-          "client_full_masked": "Y****** N**** A**** (***** S****",
+          "client_full_masked": "Yayasan N**** A**** D**** S***",
           "service": "Sertifikasi ISO Pangan",
           "deal_value": 6660000
         },
@@ -78,7 +78,7 @@
           "month_label": "Desember 2025",
           "year": 2025,
           "client": "Yayasan Al-barokah (Dapur SPPG)",
-          "client_full_masked": "Y****** A********* (***** S****",
+          "client_full_masked": "Yayasan A* b****** D**** S***",
           "service": "Paket Sertifikasi Institusional",
           "deal_value": 31080000
         },
@@ -87,7 +87,7 @@
           "month_label": "Januari 2026",
           "year": 2026,
           "client": "PT. Adipati Karya Group",
-          "client_full_masked": "P* A****** K**** G****",
+          "client_full_masked": "PT. A****** K**** G****",
           "service": "Penawaran & Sertifikasi ISO",
           "deal_value": 5000000
         },
@@ -96,7 +96,7 @@
           "month_label": "Mei 2026",
           "year": 2026,
           "client": "PT. Plaza Medis Indonesia (NSM)",
-          "client_full_masked": "P* P**** M**** I******** (****",
+          "client_full_masked": "PT. P**** M**** I******** N**",
           "service": "Sertifikasi NSM",
           "deal_value": 6660000
         },
@@ -105,7 +105,7 @@
           "month_label": "Mei 2026",
           "year": 2026,
           "client": "PT. Plaza Medis Indonesia (VRC)",
-          "client_full_masked": "P* P**** M**** I******** (****",
+          "client_full_masked": "PT. P**** M**** I******** V**",
           "service": "Sertifikasi VRC",
           "deal_value": 11100000
         },
@@ -114,7 +114,7 @@
           "month_label": "Mei 2026",
           "year": 2026,
           "client": "Yayasan Kemala Bhayangkari (SPPG Polresta Sidoarjo)",
-          "client_full_masked": "Y****** K***** B********** (**** P******* S********",
+          "client_full_masked": "Yayasan K***** B********** S*** P******* S*******",
           "service": "Sertifikasi ISO Pangan",
           "deal_value": 27000000
         },
@@ -123,7 +123,7 @@
           "month_label": "Juli 2026",
           "year": 2026,
           "client": "Yayasan Nurul Ummah (Dapur SPPG)",
-          "client_full_masked": "Y****** N**** U**** (***** S****",
+          "client_full_masked": "Yayasan N**** U**** D**** S***",
           "service": "Sertifikasi NSM",
           "deal_value": 10440000
         },
@@ -132,7 +132,7 @@
           "month_label": "Agustus 2026",
           "year": 2026,
           "client": "PT. Setrum Mobil Listrik",
-          "client_full_masked": "P* S***** M**** L******",
+          "client_full_masked": "PT. S***** M**** L******",
           "service": "Sertifikasi NSM",
           "deal_value": 7770000
         },
@@ -141,7 +141,7 @@
           "month_label": "Agustus 2026",
           "year": 2026,
           "client": "CV. Maha Karya Indonesia",
-          "client_full_masked": "C* M*** K**** I********",
+          "client_full_masked": "CV. M*** K**** I********",
           "service": "Sertifikasi NSM",
           "deal_value": 13986000
         },
@@ -150,7 +150,7 @@
           "month_label": "September 2026",
           "year": 2026,
           "client": "CV. Loviona Awstin Marine",
-          "client_full_masked": "C* L****** A***** M*****",
+          "client_full_masked": "CV. L****** A***** M*****",
           "service": "Sertifikasi NSM",
           "deal_value": 6500000
         },
@@ -159,7 +159,7 @@
           "month_label": "November 2026",
           "year": 2026,
           "client": "PT. Mitra Intertrans Forwarding",
-          "client_full_masked": "P* M**** I********* F*********",
+          "client_full_masked": "PT. M**** I********* F*********",
           "service": "Sertifikasi NSM",
           "deal_value": 15540000
         },
@@ -168,7 +168,7 @@
           "month_label": "Desember 2026",
           "year": 2026,
           "client": "PT. Mitra Intertrans Forwarding",
-          "client_full_masked": "P* M**** I********* F*********",
+          "client_full_masked": "PT. M**** I********* F*********",
           "service": "Paket Sertifikasi Institusional",
           "deal_value": 42180000
         }

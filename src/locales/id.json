@@ -6,8 +6,8 @@
     "experience": "Pengalaman",
     "skills": "Keahlian",
     "work": "Karya",
-    "marketing": "Digital Marketing",
-    "admin": "Teknikal Admin",
+    "marketing": "Hasil Kinerja Digital Marketing",
+    "admin": "Hasil Kinerja Teknikal Admin",
     "contact": "Kontak",
     "cta": "Ajak Kerja Sama"
   },
@@ -282,10 +282,6 @@
     "docs_title": "Bukti dokumen kerja",
     "docs_desc": "Tabel di bawah berasal dari pekerjaan administrasi sertifikasi yang saya kelola sendiri. Nama klien dan nomor kontak disamarkan.",
     "zoom": "Perbesar",
-    "d_rekap": "Rekap data ads & pipeline penawaran",
-    "n_rekap": "Rekap prospek iklan per bulan untuk NSM dan IWASH: status, budget, dan catatan tindak lanjut. Nomor kontak disensor.",
-    "d_evaluasi": "Evaluasi bulanan & detail klien",
-    "n_evaluasi": "Rekap 12 bulan: total klien, omzet, realisasi, pending, dan lost — plus rincian biaya sertifikasi, fee external, dan omzet per klien.",
     "d_request": "Log request sertifikat Januari–April 2026",
     "n_request": "Log permohonan sertifikat: tanggal order, request, realisasi, dan kirim untuk setiap klien, dengan status Selesai / Revisi Data / Final / On Progress.",
     "d_sertifikat": "Log sertifikat training",
@@ -293,9 +289,7 @@
     "cta_title": "Butuh sisi pemasaran digitalnya juga?",
     "cta_desc": "Saya juga menjalankan Meta Ads, membuat materi promosi, dan menutup penjualan — lihat bukti hasil kampanyenya di halaman utama.",
     "cta_marketing": "Buka halaman Digital Marketing",
-    "cta_contact": "Hubungi saya",
-    "d_rekap2": "Rekap ads per bulan — versi ringkas",
-    "n_rekap2": "Ringkasan 12 bulan Januari–Desember: status DEAL/PENDING, budget per blok bulan, dan total pendapatan ads. Nomor kontak disensor."
+    "cta_contact": "Hubungi saya"
   },
   "mk_page": {
     "back": "Kembali ke portofolio",

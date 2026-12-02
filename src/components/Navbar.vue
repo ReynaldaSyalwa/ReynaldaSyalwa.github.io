@@ -37,7 +37,7 @@ function toggleLocale() {
       </a>
 
       <!-- Desktop nav -->
-      <nav class="hidden items-center gap-6 text-[12.5px] font-medium text-ink/65 lg:flex">
+      <nav class="hidden items-center gap-3 text-[12px] font-medium text-ink/65 xl:flex">
         <a
           v-for="l in links"
           :key="l.href"
@@ -45,11 +45,17 @@ function toggleLocale() {
           class="transition-colors hover:text-ink"
         >{{ t(l.key) }}</a>
         <a
-          v-for="p in pages"
+          v-for="(p, i) in pages"
           :key="p.href"
           :href="p.href"
-          class="inline-flex items-center gap-1 rounded-pill border border-ink/15 px-2.5 py-1 text-[11.5px] font-semibold text-ink/70 transition-colors hover:border-ink/35 hover:text-ink"
-        >{{ t(p.key) }}</a>
+          class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-pill px-3 py-2 font-display text-[12px] font-extrabold tracking-tight text-ink shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-lift xl:px-3.5 xl:text-[12.5px]"
+          :class="i === 0
+            ? 'bg-amber hover:bg-amber-deep hover:text-white'
+            : 'bg-ink text-white hover:bg-ink/85'"
+        >
+          {{ t(p.key) }}
+          <ArrowUpRight class="h-3.5 w-3.5" />
+        </a>
       </nav>
 
       <div class="flex items-center gap-3">
@@ -64,7 +70,7 @@ function toggleLocale() {
         <!-- CTA -->
         <a
           href="#contact"
-          class="hidden items-center gap-1.5 rounded-pill bg-ink px-4 py-2 text-[12px] font-semibold text-white transition-opacity hover:opacity-85 sm:inline-flex"
+          class="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-pill bg-ink px-4 py-2 text-[12px] font-semibold text-white transition-opacity hover:opacity-85 sm:inline-flex"
         >
           {{ t('nav.cta') }}
           <ArrowUpRight class="h-3.5 w-3.5" />
@@ -73,7 +79,7 @@ function toggleLocale() {
         <!-- Mobile toggle -->
         <button
           type="button"
-          class="flex h-9 w-9 items-center justify-center text-ink lg:hidden"
+          class="flex h-9 w-9 items-center justify-center text-ink xl:hidden"
           :aria-label="open ? 'Close menu' : 'Open menu'"
           @click="open = !open"
         >
@@ -84,7 +90,7 @@ function toggleLocale() {
     </div>
 
     <!-- Mobile drawer -->
-    <div v-if="open" class="border-t border-ink/8 bg-cream px-5 py-4 lg:hidden">
+    <div v-if="open" class="border-t border-ink/8 bg-cream px-5 py-4 xl:hidden">
       <div class="flex flex-col gap-1">
         <a
           v-for="l in links"
@@ -97,7 +103,7 @@ function toggleLocale() {
           v-for="p in pages"
           :key="p.href"
           :href="p.href"
-          class="rounded-lg py-2 text-sm font-semibold text-amber-deep hover:bg-ink/5"
+          class="mt-1 rounded-pill bg-amber px-4 py-2.5 text-sm font-extrabold text-ink"
           @click="open = false"
         >{{ t(p.key) }} →</a>
         <a
