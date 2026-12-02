@@ -3,22 +3,20 @@ import { useI18n } from 'vue-i18n'
 
 const { t, tm } = useI18n()
 
+// Tools yang benar-benar disebut di CV (Canva, Photoshop, CapCut, Figma,
+// Meta Ads Manager, Instagram Ads, WhatsApp Business, WordPress, MS Office).
 const toolGroups = [
-  {
-    key: 'skills.group_strategy',
-    tools: ['Google Analytics', 'Google Trends', 'Meta Ads Library', 'Google Search Console'],
-  },
   {
     key: 'skills.group_design',
     tools: ['Canva', 'Adobe Photoshop', 'CapCut', 'Figma'],
   },
   {
     key: 'skills.group_ads',
-    tools: ['Meta Ads Manager', 'Instagram Ads', 'WhatsApp Business', 'Facebook Pages'],
+    tools: ['Meta Ads Manager', 'Instagram Ads', 'Facebook Pages', 'WhatsApp Business'],
   },
   {
     key: 'skills.group_admin',
-    tools: ['Microsoft Excel', 'Microsoft Word', 'Google Workspace', 'WordPress'],
+    tools: ['Microsoft Word', 'Microsoft Excel', 'Microsoft PowerPoint', 'WordPress'],
   },
 ]
 </script>
@@ -51,7 +49,7 @@ const toolGroups = [
             {{ t('skills.tools_title') }}
           </h3>
 
-          <div class="mt-5 grid gap-4 sm:grid-cols-2">
+          <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
             <div
               v-for="(g, i) in toolGroups"
               :key="g.key"
@@ -74,23 +72,19 @@ const toolGroups = [
           </div>
         </div>
 
-        <!-- Cara kerja -->
+        <!-- Non-teknis -->
         <div class="rounded-card bg-ink p-6 shadow-lift sm:p-7" data-aos="fade-left" data-aos-delay="120">
           <h3 class="font-display text-lg font-extrabold text-white">{{ t('skills.soft_title') }}</h3>
-          <ol class="mt-5 space-y-4">
+          <ul class="mt-5 grid grid-cols-1 gap-x-5 gap-y-2.5 sm:grid-cols-2 lg:grid-cols-1">
             <li
-              v-for="n in 6"
-              :key="n"
-              class="flex items-start gap-3"
+              v-for="(s, i) in tm('skills.soft')"
+              :key="i"
+              class="flex items-start gap-2.5"
             >
-              <span class="mt-0.5 font-mono text-[11px] font-bold text-amber">
-                {{ String(n).padStart(2, '0') }}
-              </span>
-              <span class="text-[13px] leading-relaxed text-white/75">
-                {{ t(`skills.soft_${n}`) }}
-              </span>
+              <span class="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-amber" aria-hidden="true" />
+              <span class="text-[12.5px] leading-relaxed text-white/75">{{ s }}</span>
             </li>
-          </ol>
+          </ul>
         </div>
       </div>
     </div>

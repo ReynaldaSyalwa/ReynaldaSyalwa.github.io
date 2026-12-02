@@ -6,7 +6,7 @@ const { t } = useI18n()
 
 const WA = 'https://wa.me/62895365490053?text=Halo%20Reynalda%20(SyaSya)%2C%20saya%20tertarik%20mendiskusikan%20peluang%20kerja%20sama.'
 const MAIL = 'mailto:vonnasyalwareynalda@gmail.com?subject=Kolaborasi%20Digital%20Marketing'
-const LI = 'https://www.linkedin.com/in/reynalda-vonna-syalwa-77359b279/'
+const LI = 'https://www.linkedin.com/in/reynalda-vonna-syalwa/'
 const CV = '/REYNALDA_VONNA_SYALWA_CV.pdf'
 </script>
 
