@@ -9,12 +9,10 @@ const open = ref(false)
 const links = [
   { href: '#about', key: 'nav.about' },
   { href: '#roles', key: 'nav.roles' },
+  { href: '#education', key: 'nav.education' },
   { href: '#experience', key: 'nav.experience' },
   { href: '#skills', key: 'nav.skills' },
   { href: '#work', key: 'nav.work' },
-  { href: '#brand', key: 'nav.brand' },
-  { href: '#growth', key: 'nav.growth' },
-  { href: '#ads', key: 'nav.ads' },
 ]
 
 // Halaman terpisah (bukan anchor) — bukti kerja tiap divisi.

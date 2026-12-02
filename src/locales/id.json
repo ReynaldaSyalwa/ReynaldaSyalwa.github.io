@@ -2,16 +2,14 @@
   "nav": {
     "about": "Tentang",
     "roles": "Peran",
+    "education": "Pendidikan",
     "experience": "Pengalaman",
     "skills": "Keahlian",
     "work": "Karya",
-    "brand": "Brand",
-    "growth": "Hasil",
-    "ads": "Iklan",
-    "contact": "Kontak",
-    "cta": "Ajak Kerja Sama",
     "marketing": "Digital Marketing",
-    "admin": "Teknikal Admin"
+    "admin": "Teknikal Admin",
+    "contact": "Kontak",
+    "cta": "Ajak Kerja Sama"
   },
   "hero": {
     "hello": "Halo, saya",
@@ -30,7 +28,8 @@
       "design": "Desain"
     },
     "quote": "Anggaran kecil bukan alasan hasil kecil. Yang menentukan adalah ketepatan audiens dan konsistensi pesan.",
-    "availability": "Terbuka untuk posisi full-time & proyek strategis"
+    "availability": "Terbuka untuk posisi full-time & proyek strategis",
+    "link_results": "Lihat hasil kinerja"
   },
   "marquee": [
     "Digital Marketing",
@@ -133,25 +132,10 @@
     "brand_iso_desc": "Sertifikasi ISO untuk institusi, PT, dan yayasan. Audiensnya pengambil keputusan B2B — butuh kredibilitas, regulasi, dan harga yang jelas.",
     "brand_iso_point1": "Angle musiman: Mid Year, End Year, Kemerdekaan",
     "brand_iso_point2": "Angle regulasi: kewajiban HACCP & ISO untuk Dapur SPPG",
-    "brand_iso_metric1": "6",
-    "brand_iso_metric1_label": "flyer kampanye",
-    "brand_iso_metric2": "3",
-    "brand_iso_metric2_label": "video promosi",
     "brand_iwash_name": "Iwash Indonesia",
     "brand_iwash_desc": "Deep cleaning soft furniture untuk rumah tangga. Audiensnya konsumen langsung — butuh harga masuk yang rendah dan rasa percaya.",
     "brand_iwash_point1": "Harga masuk Rp 50.000 dengan diskon 14–15%",
-    "brand_iwash_point2": "Alasan pilih: gratis transport, tanpa DP, bebas tungau",
-    "brand_iwash_metric1": "5",
-    "brand_iwash_metric1_label": "flyer kampanye",
-    "brand_iwash_metric2": "3",
-    "brand_iwash_metric2_label": "kampanye musiman",
-    "seasonal_title": "Pola musiman yang terbukti",
-    "seasonal_desc": "Flyer tidak dibuat asal ramai. Tiap momen punya kaitan langsung dengan kampanye iklan berbayar — dan hasilnya bisa diukur.",
-    "col_moment": "Momen",
-    "col_flyer": "Flyer",
-    "col_spend": "Ad spend",
-    "col_closing": "Closing",
-    "col_roas": "ROAS"
+    "brand_iwash_point2": "Alasan pilih: gratis transport, tanpa DP, bebas tungau"
   },
   "growth": {
     "index": "02",
@@ -198,7 +182,8 @@
         "title": "Turun ke grafik & tabel",
         "desc": "Grafik menunjukkan bulan mana yang paling bekerja, tabel menunjukkan kliennya."
       }
-    ]
+    ],
+    "metric_spend_note": "dari laporan evaluasi bulanan"
   },
   "ads": {
     "index": "03",
@@ -236,7 +221,8 @@
     "proof_badge": "Dokumentasi asli",
     "proof_zoom": "Perbesar",
     "proof_nsm": "Bukti hasil kampanye Meta Ads — NSM",
-    "proof_iwash": "Bukti hasil kampanye Meta Ads — IWASH Indonesia"
+    "proof_iwash": "Bukti hasil kampanye Meta Ads — IWASH Indonesia",
+    "s_spend_note": "dari Meta Ads Manager"
   },
   "contact": {
     "title_part1": "Mari",
@@ -291,8 +277,8 @@
   "admin_page": {
     "back": "Kembali ke portofolio",
     "eyebrow": "DIVISI 01 · ADMINISTRASI TEKNIS",
-    "title": "Teknikal Admin",
-    "lead": "Sisi lain pekerjaan saya: mengolah data klien sertifikasi, menyusun dokumen, dan mengawal permohonan sampai sertifikat terbit dan diakui badan akreditasi Inggris (IASCB). Halaman ini khusus berisi bukti kerja administrasi — tidak dicampur dengan materi digital marketing.",
+    "title": "Hasil Kinerja Saya di Bidang Teknikal Admin",
+    "lead": "Alur administrasi teknis yang saya pegang dari dokumen pertama masuk sampai sertifikat disetujui badan akreditasi Inggris IASCB.",
     "docs_title": "Bukti dokumen kerja",
     "docs_desc": "Tabel di bawah berasal dari pekerjaan administrasi sertifikasi yang saya kelola sendiri. Nama klien dan nomor kontak disamarkan.",
     "zoom": "Perbesar",
@@ -314,8 +300,8 @@
   "mk_page": {
     "back": "Kembali ke portofolio",
     "eyebrow": "DIVISI 02 · PEMASARAN DIGITAL",
-    "title": "Digital Marketing",
-    "lead": "Sisi ini berisi pekerjaan akuisisi klien: strategi Meta Ads, materi promosi yang saya buat sendiri, dan hasil kampanye yang bisa dibaca dari Ads Manager. Dipisah dari halaman Teknikal Admin supaya kedua peran terlihat utuh, bukan saling menutupi.",
+    "title": "Hasil Kinerja Saya di Bidang Digital Marketing",
+    "lead": "Tiga lapis kerja pemasaran digital yang saya jalankan: menyusun brand dan konten, membaca angka pertumbuhan, lalu mengeksekusinya lewat kampanye iklan berbayar — semuanya bisa dilacak sampai closing.",
     "period_label": "Periode",
     "p_all": "Semua",
     "p_2025": "2025",
@@ -346,5 +332,11 @@
     "cta_desc": "Saya juga mengelola berkas sertifikasi klien, menyusun dokumen, dan mengawal permohonan sampai disetujui badan akreditasi Inggris.",
     "cta_admin": "Buka halaman Teknikal Admin",
     "cta_contact": "Hubungi saya"
+  },
+  "education": {
+    "lead": "Latar belakang formal yang jadi dasar cara saya bekerja: terbiasa dengan data, sistem, dan proses yang harus rapi.",
+    "degree": "Sarjana",
+    "highschool": "Sekolah Menengah",
+    "highschool_note": "Rekayasa Perangkat Lunak — dasar logika pemrograman dan basis data yang saya pakai untuk mengolah data klien."
   }
 }

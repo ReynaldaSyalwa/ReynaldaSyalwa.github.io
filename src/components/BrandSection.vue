@@ -1,10 +1,8 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import SectionBanner from './SectionBanner.vue'
-import { PORTFOLIO, formatIDR, roasStr } from '../composables/usePortfolio'
 
-const { t, locale } = useI18n()
-const iwash = PORTFOLIO.iwash_campaigns
+const { t } = useI18n()
 </script>
 
 <template>
@@ -48,18 +46,6 @@ const iwash = PORTFOLIO.iwash_campaigns
               {{ t('brand.brand_iso_point2') }}
             </li>
           </ul>
-
-          <div class="mt-5 flex gap-6 border-t border-ink/8 pt-4">
-            <div>
-              <p class="font-display text-2xl font-extrabold leading-none text-ink">{{ t('brand.brand_iso_metric1') }}</p>
-              <p class="mt-1 text-[10.5px] uppercase tracking-wide2 text-ink/40">{{ t('brand.brand_iso_metric1_label') }}</p>
-            </div>
-            <div class="h-8 w-px bg-ink/10" />
-            <div>
-              <p class="font-display text-2xl font-extrabold leading-none text-ink">{{ t('brand.brand_iso_metric2') }}</p>
-              <p class="mt-1 text-[10.5px] uppercase tracking-wide2 text-ink/40">{{ t('brand.brand_iso_metric2_label') }}</p>
-            </div>
-          </div>
         </article>
 
         <!-- Iwash -->
@@ -88,71 +74,9 @@ const iwash = PORTFOLIO.iwash_campaigns
               {{ t('brand.brand_iwash_point2') }}
             </li>
           </ul>
-
-          <div class="mt-5 flex gap-6 border-t border-ink/8 pt-4">
-            <div>
-              <p class="font-display text-2xl font-extrabold leading-none text-ink">{{ t('brand.brand_iwash_metric1') }}</p>
-              <p class="mt-1 text-[10.5px] uppercase tracking-wide2 text-ink/40">{{ t('brand.brand_iwash_metric1_label') }}</p>
-            </div>
-            <div class="h-8 w-px bg-ink/10" />
-            <div>
-              <p class="font-display text-2xl font-extrabold leading-none text-ink">{{ t('brand.brand_iwash_metric2') }}</p>
-              <p class="mt-1 text-[10.5px] uppercase tracking-wide2 text-ink/40">{{ t('brand.brand_iwash_metric2_label') }}</p>
-            </div>
-          </div>
         </article>
       </div>
 
-      <!-- Pola musiman -->
-      <div class="mt-10">
-        <h3 class="font-display text-lg font-extrabold text-ink" data-aos="fade-up">
-          {{ t('brand.seasonal_title') }}
-        </h3>
-        <p class="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-ink/55" data-aos="fade-up" data-aos-delay="80">
-          {{ t('brand.seasonal_desc') }}
-        </p>
-
-        <div class="mt-5 overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft" data-aos="fade-up" data-aos-delay="140">
-          <div class="overflow-x-auto">
-            <table class="w-full min-w-[560px] border-collapse text-left">
-              <thead>
-                <tr class="border-b border-ink/8 bg-ink/[0.02]">
-                  <th class="px-4 py-2.5 text-[10px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('brand.col_moment') }}</th>
-                  <th class="px-4 py-2.5 text-[10px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('brand.col_flyer') }}</th>
-                  <th class="px-4 py-2.5 text-right text-[10px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('brand.col_spend') }}</th>
-                  <th class="px-4 py-2.5 text-right text-[10px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('brand.col_closing') }}</th>
-                  <th class="px-4 py-2.5 text-right text-[10px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('brand.col_roas') }}</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr
-                  v-for="c in iwash"
-                  :key="c.moment"
-                  class="border-b border-ink/5 last:border-0"
-                >
-                  <td class="px-4 py-3 text-[12.5px] font-semibold text-ink">{{ c.moment_id }}</td>
-                  <td class="px-4 py-3 text-[12px] text-ink/55">
-                    {{ c.moment === 'Imlek' ? 'Valentine Days' : c.moment === 'Ramadhan Batch 1' ? 'Promo Ramadhan' : 'HUT Surabaya' }}
-                  </td>
-                  <td class="px-4 py-3 text-right font-mono text-[12px] text-ink/60">{{ formatIDR(c.ad_spend) }}</td>
-                  <td class="px-4 py-3 text-right text-[12.5px] font-semibold text-ink">{{ c.results }}</td>
-                  <td class="px-4 py-3 text-right">
-                    <span class="rounded-pill bg-amber/12 px-2.5 py-1 font-display text-[11.5px] font-extrabold text-amber-deep">
-                      {{ roasStr(c.revenue / c.ad_spend, locale) }}x
-                    </span>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <p class="mt-3 text-[11.5px] text-ink/40">
-          {{ locale === 'id'
-            ? 'Setiap flyer dipasangkan dengan kampanye iklan pada bulan yang sama — inilah yang membuat hasilnya bisa diukur.'
-            : 'Each flyer is paired with an ad campaign in the same month — which is what makes the results measurable.' }}
-        </p>
-      </div>
     </div>
   </section>
 </template>

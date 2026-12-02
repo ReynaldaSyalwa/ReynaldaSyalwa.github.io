@@ -179,6 +179,7 @@ watch([PERIOD, locale], () => {
             <span class="text-[0.5em] font-bold text-ink/35">Jt</span>
           </p>
           <p class="mt-2 font-mono text-[10.5px] text-ink/30">{{ formatIDR(period.ad_spend) }}</p>
+          <p class="mt-1 text-[9.5px] text-ink/30">{{ t('growth.metric_spend_note') }}</p>
         </div>
 
         <div class="rounded-card border border-amber/30 bg-amber/8 p-5 shadow-soft" data-aos="fade-up" data-aos-delay="140">

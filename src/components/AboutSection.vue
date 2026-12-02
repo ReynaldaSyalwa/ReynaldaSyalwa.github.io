@@ -34,28 +34,9 @@ const stats = [
             <p data-aos="fade-up" data-aos-delay="180">{{ t('about.p3') }}</p>
           </div>
 
-          <!-- Pendidikan -->
-          <div class="mt-8 border-t border-ink/10 pt-6" data-aos="fade-up" data-aos-delay="240">
-            <p class="mb-3 text-[10.5px] font-bold uppercase tracking-wide2 text-ink/35">
-              {{ t('about.education') }}
-            </p>
-            <div class="space-y-3">
-              <div>
-                <p class="font-display text-sm font-bold text-ink">{{ t('about.edu_school') }}</p>
-                <p class="text-[12.5px] text-ink/55">
-                  {{ t('about.edu_major') }} · {{ t('about.edu_gpa') }} · {{ t('about.edu_years') }}
-                </p>
-              </div>
-              <div>
-                <p class="font-display text-sm font-bold text-ink">{{ t('about.edu_high') }}</p>
-                <p class="text-[12.5px] text-ink/55">
-                  {{ t('about.edu_high_major') }} · {{ t('about.edu_high_years') }}
-                </p>
-              </div>
-            </div>
-
-            <!-- Statistik: 3 kolom sejajar, tinggi kolom kiri-kanan jadi seimbang -->
-            <div class="mt-8 grid grid-cols-3 gap-2 sm:gap-2.5">
+          <!-- Statistik -->
+          <div class="mt-8 border-t border-ink/10 pt-6">
+            <div class="grid grid-cols-3 gap-2 sm:gap-2.5">
               <div
                 v-for="(s, i) in stats"
                 :key="s.key"

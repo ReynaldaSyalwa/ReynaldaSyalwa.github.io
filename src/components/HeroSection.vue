@@ -27,10 +27,10 @@ const heroPortrait = '/media/profile/syasya-portrait.png'
         </span>
 
         <a
-          href="#growth"
+          href="./digital-marketing.html"
           class="group inline-flex items-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-wide2 text-ink/45 transition-colors hover:text-ink"
         >
-          {{ t('growth.index') }} — {{ t('growth.title_part1') }} {{ t('growth.title_part2') }} {{ t('growth.title_part3') }}
+          {{ t('nav.marketing') }} — {{ t('hero.link_results') }}
           <ArrowRight class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
         </a>
       </div>

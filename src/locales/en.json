@@ -2,16 +2,14 @@
   "nav": {
     "about": "About",
     "roles": "Roles",
+    "education": "Education",
     "experience": "Experience",
     "skills": "Skills",
     "work": "Work",
-    "brand": "Brand",
-    "growth": "Results",
-    "ads": "Ads",
-    "contact": "Contact",
-    "cta": "Let's Work Together",
     "marketing": "Digital Marketing",
-    "admin": "Technical Admin"
+    "admin": "Technical Admin",
+    "contact": "Contact",
+    "cta": "Let's Work Together"
   },
   "hero": {
     "hello": "Hi, I'm",
@@ -30,7 +28,8 @@
       "design": "Design"
     },
     "quote": "A small budget is no excuse for small results. What matters is the right audience and a consistent message.",
-    "availability": "Open to full-time roles & strategic projects"
+    "availability": "Open to full-time roles & strategic projects",
+    "link_results": "See performance results"
   },
   "marquee": [
     "Digital Marketing",
@@ -133,25 +132,10 @@
     "brand_iso_desc": "ISO certification for institutions, companies, and foundations. The audience is B2B decision makers — they need credibility, regulation, and clear pricing.",
     "brand_iso_point1": "Seasonal angles: Mid Year, End Year, Independence Day",
     "brand_iso_point2": "Regulatory angle: mandatory HACCP & ISO for SPPG kitchens",
-    "brand_iso_metric1": "6",
-    "brand_iso_metric1_label": "campaign flyers",
-    "brand_iso_metric2": "3",
-    "brand_iso_metric2_label": "promo videos",
     "brand_iwash_name": "Iwash Indonesia",
     "brand_iwash_desc": "Deep cleaning of soft furniture for households. The audience is the end consumer — they need a low entry price and trust.",
     "brand_iwash_point1": "Entry price Rp 50,000 with 14–15% discounts",
-    "brand_iwash_point2": "Reasons to choose: free transport, no down payment, mite-free",
-    "brand_iwash_metric1": "5",
-    "brand_iwash_metric1_label": "campaign flyers",
-    "brand_iwash_metric2": "3",
-    "brand_iwash_metric2_label": "seasonal campaigns",
-    "seasonal_title": "A proven seasonal pattern",
-    "seasonal_desc": "Flyers are not made just to look busy. Each moment ties directly to a paid campaign — and the results are measurable.",
-    "col_moment": "Moment",
-    "col_flyer": "Flyer",
-    "col_spend": "Ad spend",
-    "col_closing": "Closed",
-    "col_roas": "ROAS"
+    "brand_iwash_point2": "Reasons to choose: free transport, no down payment, mite-free"
   },
   "growth": {
     "index": "02",
@@ -198,7 +182,8 @@
         "title": "Go down to chart & table",
         "desc": "The chart shows which months worked hardest, the table shows the clients."
       }
-    ]
+    ],
+    "metric_spend_note": "from the monthly evaluation report"
   },
   "ads": {
     "index": "03",
@@ -236,7 +221,8 @@
     "proof_badge": "Original documentation",
     "proof_zoom": "Enlarge",
     "proof_nsm": "Meta Ads results — NSM campaigns",
-    "proof_iwash": "Meta Ads results — IWASH Indonesia campaigns"
+    "proof_iwash": "Meta Ads results — IWASH Indonesia campaigns",
+    "s_spend_note": "from Meta Ads Manager"
   },
   "contact": {
     "title_part1": "Let's",
@@ -291,8 +277,8 @@
   "admin_page": {
     "back": "Back to portfolio",
     "eyebrow": "DIVISION 01 · TECHNICAL ADMINISTRATION",
-    "title": "Technical Admin",
-    "lead": "The other side of my work: processing certification client data, drafting documents, and escorting applications through to certificates issued and recognised by the UK accreditation body (IASCB). This page holds administrative work only — not mixed with digital marketing material.",
+    "title": "My Performance Results in Technical Administration",
+    "lead": "The technical administration flow I own from the first document coming in to a certificate approved by the UK accreditation body IASCB.",
     "docs_title": "Work document evidence",
     "docs_desc": "The tables below come from certification administrative work I managed myself. Client names and contact numbers are masked.",
     "zoom": "Enlarge",
@@ -314,8 +300,8 @@
   "mk_page": {
     "back": "Back to portfolio",
     "eyebrow": "DIVISION 02 · DIGITAL MARKETING",
-    "title": "Digital Marketing",
-    "lead": "This side covers client acquisition: Meta Ads strategy, promotional material I produce myself, and campaign results straight from Ads Manager. Kept separate from the Technical Admin page so both roles read in full rather than one hiding the other.",
+    "title": "My Performance Results in Digital Marketing",
+    "lead": "Three layers of digital marketing work I run: shaping brand and content, reading growth numbers, then executing them through paid campaigns — all traceable to closed deals.",
     "period_label": "Period",
     "p_all": "All",
     "p_2025": "2025",
@@ -346,5 +332,11 @@
     "cta_desc": "I also manage certification client files, draft documents, and escort applications until approved by the UK accreditation body.",
     "cta_admin": "Open the Technical Admin page",
     "cta_contact": "Contact me"
+  },
+  "education": {
+    "lead": "The formal background behind how I work: comfortable with data, systems, and processes that have to stay tidy.",
+    "degree": "Bachelor's Degree",
+    "highschool": "High School",
+    "highschool_note": "Software Engineering — the programming and database logic I use to process client data."
   }
 }

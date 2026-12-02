@@ -34,12 +34,6 @@ watch(PERIOD, async () => {
   AOS.refreshHard()
 })
 
-const periods = [
-  { id: 'all', key: 'ads.filter_label' },
-  { id: '2025', key: 'growth.period_2025' },
-  { id: '2026', key: 'growth.period_2026' },
-]
-
 const bestCpr = computed(() => {
   const list = campaigns.value
   if (!list.length) return null
@@ -71,20 +65,16 @@ const metrics = computed(() => [
           {{ t('ads.lead') }}
         </p>
 
+        <!-- Filter periode sudah ada di blok 02 di atas halaman ini; di sini
+             hanya ditunjukkan periode yang sedang aktif supaya tidak dobel UI. -->
         <div class="shrink-0" data-aos="fade-left">
           <p class="mb-2 text-[10px] font-bold uppercase tracking-wide2 text-ink/35">
             {{ t('ads.filter_label') }}
           </p>
-          <div class="inline-flex rounded-pill border border-ink/15 bg-white p-1 shadow-soft">
-            <button
-              v-for="p in periods"
-              :key="p.id"
-              type="button"
-              class="rounded-pill px-4 py-2 text-[12.5px] font-bold transition-colors sm:px-5"
-              :class="PERIOD === p.id ? 'bg-ink text-white' : 'text-ink/55 hover:text-ink'"
-              @click="PERIOD = p.id"
-            >{{ p.id === 'all' ? t('growth.period_all') : p.id }}</button>
-          </div>
+          <p class="inline-flex items-center gap-2 rounded-pill border border-ink/15 bg-white px-4 py-2 text-[12.5px] font-bold text-ink shadow-soft">
+            <span class="h-1.5 w-1.5 rounded-full bg-amber"></span>
+            {{ PERIOD === 'all' ? t('growth.period_all') : PERIOD }}
+          </p>
         </div>
       </div>
 
@@ -103,6 +93,9 @@ const metrics = computed(() => [
           </p>
           <p class="mt-1.5 text-[9.5px] font-medium uppercase tracking-wide2 text-white/35">
             {{ t(m.key) }}
+          </p>
+          <p v-if="m.key === 'ads.metric_spend'" class="mt-1 text-[9px] normal-case tracking-normal text-white/25">
+            {{ t('ads.s_spend_note') }}
           </p>
         </div>
       </div>

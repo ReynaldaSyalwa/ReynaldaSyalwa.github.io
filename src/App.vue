@@ -4,12 +4,10 @@ import HeroSection from './components/HeroSection.vue'
 import MarqueeTicker from './components/MarqueeTicker.vue'
 import AboutSection from './components/AboutSection.vue'
 import RolesSection from './components/RolesSection.vue'
+import EducationSection from './components/EducationSection.vue'
 import ExperienceSection from './components/ExperienceSection.vue'
 import SkillsSection from './components/SkillsSection.vue'
 import WorkGallery from './components/WorkGallery.vue'
-import BrandSection from './components/BrandSection.vue'
-import GrowthSection from './components/GrowthSection.vue'
-import AdsSection from './components/AdsSection.vue'
 import ContactFooter from './components/ContactFooter.vue'
 </script>
 
@@ -23,13 +21,11 @@ import ContactFooter from './components/ContactFooter.vue'
 
       <AboutSection />
       <RolesSection />
+      <EducationSection />
       <ExperienceSection />
       <SkillsSection />
 
       <WorkGallery />
-      <BrandSection />
-      <GrowthSection />
-      <AdsSection />
 
       <ContactFooter />
     </main>

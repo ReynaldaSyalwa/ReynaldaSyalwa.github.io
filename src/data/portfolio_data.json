@@ -684,17 +684,6 @@
       "link_clicks": 43
     },
     {
-      "period": "Februari-Maret 2026",
-      "campaign_name": "Ads NSM Februari - Maret 2026",
-      "amount_spent": 189720,
-      "spent_with_tax": 210589,
-      "reach": 3407,
-      "impressions": 4590,
-      "results_messaging": 6,
-      "cost_per_result": 31620,
-      "link_clicks": 24
-    },
-    {
       "period": "Maret 2026",
       "campaign_name": "Ads NSM Maret 2026 ISO M...",
       "amount_spent": 140198,
@@ -754,7 +743,7 @@
       "campaign_name": "Ads NSM Juni 2026",
       "amount_spent": 158944,
       "spent_with_tax": 176428,
-      "reach": 2178,
+      "reach": 2173,
       "impressions": 3575,
       "results_messaging": 10,
       "cost_per_result": 15894,
@@ -765,7 +754,7 @@
       "campaign_name": "Ads NSM Juli 2026",
       "amount_spent": 193658,
       "spent_with_tax": 214960,
-      "reach": 4505,
+      "reach": 4372,
       "impressions": 6990,
       "results_messaging": 16,
       "cost_per_result": 12104,
@@ -776,7 +765,7 @@
       "campaign_name": "Ads NSM Agustus 2026",
       "amount_spent": 357477,
       "spent_with_tax": 396799,
-      "reach": 6290,
+      "reach": 6110,
       "impressions": 9526,
       "results_messaging": 36,
       "cost_per_result": 9930,
@@ -787,7 +776,7 @@
       "campaign_name": "Ads NSM September 2026",
       "amount_spent": 361378,
       "spent_with_tax": 401130,
-      "reach": 10766,
+      "reach": 10690,
       "impressions": 13406,
       "results_messaging": 12,
       "cost_per_result": 30115,
@@ -798,7 +787,7 @@
       "campaign_name": "Ads NSM Oktober 2026",
       "amount_spent": 449098,
       "spent_with_tax": 498499,
-      "reach": 16690,
+      "reach": 16862,
       "impressions": 20511,
       "results_messaging": 8,
       "cost_per_result": 56137,
@@ -807,13 +796,13 @@
     {
       "period": "November 2026",
       "campaign_name": "Ads NSM November 2026",
-      "amount_spent": 278507,
-      "spent_with_tax": 309143,
-      "reach": 32676,
-      "impressions": 36389,
-      "results_messaging": 7,
-      "cost_per_result": 39787,
-      "link_clicks": 75
+      "amount_spent": 414796,
+      "spent_with_tax": 460424,
+      "reach": 34929,
+      "impressions": 39857,
+      "results_messaging": 14,
+      "cost_per_result": 29628,
+      "link_clicks": 101
     }
   ],
   "iwash_campaigns": [
@@ -855,7 +844,7 @@
       "ad_spend": 9934605,
       "roas": 23.06,
       "avg_deal_value": 10412727,
-      "campaigns": 27
+      "campaigns": 26
     },
     "2025": {
       "deals": 12,
@@ -871,19 +860,19 @@
       "ad_spend": 4735148,
       "roas": 30.87,
       "avg_deal_value": 14617600,
-      "campaigns": 14
+      "campaigns": 13
     }
   },
   "meta_ads": {
     "all": {
-      "campaigns": 27,
-      "spend": 8753344,
-      "reach": 218070,
-      "impressions": 286419,
-      "chats": 606,
-      "link_clicks": 2286,
+      "campaigns": 26,
+      "spend": 8699913,
+      "reach": 216694,
+      "impressions": 285297,
+      "chats": 607,
+      "link_clicks": 2288,
       "best_cpr": 3612,
-      "cost_per_chat": 14444
+      "cost_per_chat": 14333
     },
     "2025": {
       "campaigns": 13,
@@ -896,14 +885,14 @@
       "cost_per_chat": 12754
     },
     "2026": {
-      "campaigns": 14,
-      "spend": 3753663,
-      "reach": 122579,
-      "impressions": 152600,
-      "chats": 214,
-      "link_clicks": 733,
+      "campaigns": 13,
+      "spend": 3700232,
+      "reach": 121203,
+      "impressions": 151478,
+      "chats": 215,
+      "link_clicks": 735,
       "best_cpr": 3612,
-      "cost_per_chat": 17540
+      "cost_per_chat": 17210
     }
   }
 }
