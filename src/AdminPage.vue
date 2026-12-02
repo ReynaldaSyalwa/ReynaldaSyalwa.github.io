@@ -123,7 +123,7 @@ const docs = [
           </p>
           <div class="mt-5 flex flex-wrap gap-2.5">
             <a
-              href="./index.html#ads"
+              href="./digital-marketing.html"
               class="inline-flex items-center gap-1.5 rounded-pill bg-amber px-5 py-2.5 text-[12.5px] font-bold text-ink transition-opacity hover:opacity-90"
             >
               {{ t('admin_page.cta_marketing') }}
