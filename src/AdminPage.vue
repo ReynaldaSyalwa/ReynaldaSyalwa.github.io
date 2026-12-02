@@ -17,6 +17,7 @@ const url = f => `/media/admin/${f}.webp`
 
 const docs = [
   { key: 'rekap', file: 'admin_01_rekap_ads_pipeline', icon: ClipboardList },
+  { key: 'rekap2', file: 'admin_02_rekap_ads_bulanan', icon: ClipboardList },
   { key: 'evaluasi', file: 'admin_03_evaluasi_nov2026', icon: Wallet },
   { key: 'request', file: 'admin_04_log_request', icon: FileSpreadsheet },
   { key: 'sertifikat', file: 'admin_05_log_sertifikat_training', icon: BadgeCheck },
