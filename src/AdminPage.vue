@@ -1,27 +1,38 @@
 <script setup>
 /**
  * Halaman Teknikal Admin — dipisah total dari halaman digital marketing.
- * Berisi bukti kerja administrasi sertifikasi: rekap ads, evaluasi bulanan,
- * log request sertifikat, dan log sertifikat training.
+ *
+ * Catatan: sebelumnya halaman ini menampilkan dua screenshot tabel (log request
+ * sertifikat & log sertifikat training) yang ternyata masih template kosong —
+ * nama peserta "XXXXX", perusahaan "PT. XYZ", dan tanggal yang sama di semua
+ * baris. Data contoh seperti itu tidak pantas tampil di portofolio publik, jadi
+ * diganti tabel rekap yang benar-benar dihitung dari data closing.
  */
-import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import {
-  FileSpreadsheet, BadgeCheck, ArrowUpRight,
-} from 'lucide-vue-next'
+import { ArrowUpRight } from 'lucide-vue-next'
+import { PORTFOLIO, formatIDR } from './composables/usePortfolio'
 
 const { t, locale } = useI18n()
 
-const zoom = ref(null)
-const url = f => `/media/admin/${f}.webp`
+const iso = PORTFOLIO.business_lines.find(l => l.id === 'iso')
 
-// Tiga dokumen rekap/evaluasi dihapus atas permintaan SyaSya: isinya tabel
-// internal yang memuat nama PT dan angka operasional. Yang tersisa hanya dua
-// log yang memang bukti proses ke badan akreditasi.
-const docs = [
-  { key: 'request', file: 'admin_04_log_request', icon: FileSpreadsheet },
-  { key: 'sertifikat', file: 'admin_05_log_sertifikat_training', icon: BadgeCheck },
-]
+// Rekap klien sertifikasi: dari deals_list, dikelompokkan per bulan.
+const months = (() => {
+  const groups = []
+  for (const d of iso.deals_list) {
+    const last = groups[groups.length - 1]
+    if (last && last.period === d.period) {
+      last.rows.push(d)
+      last.total += d.deal_value
+    } else {
+      groups.push({ period: d.period, month_label: d.month_label, rows: [d], total: d.deal_value })
+    }
+  }
+  return groups
+})()
+
+const totalDeals = iso.deals_list.length
+const totalValue = iso.deals_list.reduce((a, d) => a + d.deal_value, 0)
 </script>
 
 <template>
@@ -49,7 +60,7 @@ const docs = [
     </section>
 
     <!-- Alur kerja -->
-    <section class="px-5 pb-4 sm:px-8">
+    <section class="px-5 pb-10 sm:px-8">
       <div class="mx-auto max-w-shell">
         <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <div
@@ -68,8 +79,8 @@ const docs = [
       </div>
     </section>
 
-    <!-- Bukti dokumen -->
-    <section class="px-5 py-10 sm:px-8 sm:py-14">
+    <!-- Rekap klien sertifikasi: data nyata, bukan contoh -->
+    <section class="px-5 pb-14 sm:px-8 sm:pb-20">
       <div class="mx-auto max-w-shell">
         <h2 class="font-display text-lg font-extrabold text-ink">
           {{ t('admin_page.docs_title') }}
@@ -78,35 +89,66 @@ const docs = [
           {{ t('admin_page.docs_desc') }}
         </p>
 
-        <div class="mt-6 space-y-4">
-          <figure
-            v-for="d in docs"
-            :key="d.file"
-            class="group cursor-zoom-in overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft transition-shadow hover:shadow-lift"
-            @click="zoom = d"
-          >
-            <div class="flex items-center justify-between gap-3 border-b border-ink/8 px-4 py-3">
-              <div class="flex items-center gap-2">
-                <component :is="d.icon" class="h-4 w-4 text-amber-deep" />
-                <p class="text-[12.5px] font-bold text-ink">{{ t(`admin_page.d_${d.key}`) }}</p>
-              </div>
-              <span class="rounded-pill bg-amber/12 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wide2 text-amber-deep">
-                {{ t('admin_page.zoom') }}
-              </span>
-            </div>
-            <div class="bg-[#fbfbf9] p-2 sm:p-3">
-              <img
-                :src="url(d.file)"
-                :alt="t(`admin_page.d_${d.key}`)"
-                class="w-full rounded-[10px] border border-ink/6"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <figcaption class="border-t border-ink/8 px-4 py-3 text-[11.5px] leading-relaxed text-ink/50">
-              {{ t(`admin_page.n_${d.key}`) }}
-            </figcaption>
-          </figure>
+        <div class="mt-6 overflow-hidden rounded-card border border-ink/8 bg-white shadow-soft">
+          <div class="flex items-center justify-between border-b border-ink/8 px-5 py-3.5">
+            <p class="text-[12.5px] font-bold text-ink">{{ t('admin_page.recap_table') }}</p>
+            <span class="rounded-pill bg-ink/5 px-2.5 py-1 font-mono text-[10.5px] text-ink/50 tabular-figures">
+              {{ totalDeals }} {{ locale === 'id' ? 'deal' : 'deals' }}
+            </span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[560px] border-collapse text-left">
+              <thead>
+                <tr class="border-b border-ink/8 bg-ink/[0.02]">
+                  <th class="px-5 py-2.5 text-[9.5px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('admin_page.col_month') }}</th>
+                  <th class="px-5 py-2.5 text-[9.5px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('admin_page.col_client') }}</th>
+                  <th class="px-5 py-2.5 text-[9.5px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('admin_page.col_service') }}</th>
+                  <th class="px-5 py-2.5 text-right text-[9.5px] font-bold uppercase tracking-wide2 text-ink/40">{{ t('admin_page.col_value') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template v-for="g in months" :key="g.period">
+                  <tr class="border-b border-ink/5 bg-cream/40">
+                    <td class="px-5 py-2 text-[10.5px] font-bold uppercase tracking-wide2 text-amber-deep">
+                      {{ g.month_label }}
+                    </td>
+                    <td class="px-5 py-2 font-mono text-[10.5px] text-ink/35">
+                      {{ g.rows.length }} {{ locale === 'id' ? 'klien' : 'clients' }}
+                    </td>
+                    <td />
+                    <td class="px-5 py-2 text-right font-mono text-[11px] font-semibold text-ink/70">
+                      {{ formatIDR(g.total) }}
+                    </td>
+                  </tr>
+                  <tr
+                    v-for="row in g.rows"
+                    :key="`${g.period}-${row.client}`"
+                    class="border-b border-ink/5 last:border-0 hover:bg-ink/[0.015]"
+                  >
+                    <td />
+                    <td class="px-5 py-2 text-[12px] font-medium text-ink">{{ row.client_full_masked || row.client }}</td>
+                    <td class="px-5 py-2 text-[11.5px] text-ink/50">{{ row.service }}</td>
+                    <td class="px-5 py-2 text-right font-mono text-[11.5px] text-ink/55">{{ formatIDR(row.deal_value) }}</td>
+                  </tr>
+                </template>
+              </tbody>
+              <tfoot>
+                <tr class="border-t border-ink/10 bg-ink/[0.03]">
+                  <td colspan="3" class="px-5 py-2.5 text-[11px] font-bold uppercase tracking-wide2 text-ink/50">
+                    Total
+                  </td>
+                  <td class="px-5 py-2.5 text-right font-mono text-[12px] font-bold text-ink">
+                    {{ formatIDR(totalValue) }}
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <p class="border-t border-ink/8 px-5 py-3 text-[10.5px] leading-relaxed text-ink/40">
+            {{ t('admin_page.recap_note') }}
+          </p>
         </div>
       </div>
     </section>
@@ -139,28 +181,5 @@ const docs = [
         </div>
       </div>
     </section>
-
-    <!-- Lightbox -->
-    <Teleport to="body">
-      <div
-        v-if="zoom"
-        class="fixed inset-0 z-[80] flex items-center justify-center bg-ink/85 p-4 backdrop-blur-sm"
-        @click.self="zoom = null"
-      >
-        <div class="max-h-full w-full max-w-6xl overflow-hidden rounded-card bg-white shadow-lift">
-          <div class="flex items-center justify-between gap-4 border-b border-ink/8 px-5 py-3">
-            <p class="text-[13px] font-bold text-ink">{{ t(`admin_page.d_${zoom.key}`) }}</p>
-            <button
-              type="button"
-              class="rounded-pill bg-ink/5 px-3 py-1.5 text-[11.5px] font-bold text-ink/60 hover:bg-ink/10 hover:text-ink"
-              @click="zoom = null"
-            >{{ t('common.close') }}</button>
-          </div>
-          <div class="max-h-[78vh] overflow-auto bg-cream p-3">
-            <img :src="url(zoom.file)" alt="" class="w-full rounded-card" />
-          </div>
-        </div>
-      </div>
-    </Teleport>
   </main>
 </template>
